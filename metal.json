@@ -1,0 +1,2605 @@
+{
+  "sha256": {
+    "roman-tmetal-dbf13.txt": "a87dda205755e37412922db3f3f85c44ebe65d5428b6c65be6cb00d7123f148f",
+    "spx-per-image.csv.gz": "ad452337255c3fd66a4fed3c71de7c295e9230c0ceff86f11a59f33050041c88",
+    "measurements.csv.gz": "17d1e4b78ce988eaefc54b41364aa22f0623c0ce450103790a4734aef88ba050"
+  },
+  "season_mjd_cuts": [
+    60926.92695461,
+    61109.62691849
+  ],
+  "all_t": {
+    "eligible_before_coverage": 123,
+    "wavelength_range_um": [
+      1.022736,
+      2.298482
+    ],
+    "all": {
+      "n_train": 108,
+      "n_test": 108,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J2112+3030",
+        "sd": "J2112-0529",
+        "esd": "J0616-6407"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 45.87985329423956,
+          "train": 118.53245356388636,
+          "test": 118.53245356388634
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 53.60081325909933,
+          "train": 119.14343993723006,
+          "test": 119.14343993723006
+        },
+        {
+          "object": "J2112+3030",
+          "instrument": "NIRES",
+          "type": "d/sdT2.5",
+          "amplitude": 38.39611312009225,
+          "train": 124.38352199949259,
+          "test": 124.38352199949257
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 70.54113896808065,
+          "train": 126.24278385444715,
+          "test": 126.24278385444715
+        },
+        {
+          "object": "J1254-0122",
+          "instrument": "NIRES",
+          "type": "dT2.0",
+          "amplitude": 35.221914066422244,
+          "train": 126.96463437587586,
+          "test": 126.96463437587583
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 50.40914616136651,
+          "train": 127.44863070696458,
+          "test": 127.44863070696455
+        },
+        {
+          "object": "J2112-0529",
+          "instrument": "NIRES",
+          "type": "sdT1.0",
+          "amplitude": 39.846712179490765,
+          "train": 127.68526112896853,
+          "test": 127.68526112896852
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 39.6557439675791,
+          "train": 127.71425787785954,
+          "test": 127.71425787785955
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 48.98250200876418,
+          "train": 130.24226890124535,
+          "test": 130.24226890124532
+        },
+        {
+          "object": "J0004-1336",
+          "instrument": "SpeX",
+          "type": "d/sdT2.0",
+          "amplitude": 38.01082394141036,
+          "train": 130.34444848564863,
+          "test": 130.34444848564866
+        },
+        {
+          "object": "J0301-2319",
+          "instrument": "SpeX",
+          "type": "d/sdT1.0",
+          "amplitude": 32.18949800636603,
+          "train": 133.58092845828446,
+          "test": 133.5809284582845
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 71.46286257033942,
+          "train": 137.00110374935758,
+          "test": 137.00110374935758
+        },
+        {
+          "object": "J0837-0000",
+          "instrument": "NIRES",
+          "type": "dT1.0",
+          "amplitude": 29.594043317217263,
+          "train": 137.04830475874402,
+          "test": 137.04830475874402
+        },
+        {
+          "object": "J0645-6646",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT0.0",
+          "amplitude": 30.38039151187535,
+          "train": 141.901390236339,
+          "test": 141.901390236339
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 81.0224835249647,
+          "train": 143.93816220886407,
+          "test": 143.93816220886401
+        },
+        {
+          "object": "J1524-2620",
+          "instrument": "NIRES",
+          "type": "sdT0.0",
+          "amplitude": 29.025279038523273,
+          "train": 144.41316719620391,
+          "test": 144.41316719620391
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 75.88019687087602,
+          "train": 144.46836926878368,
+          "test": 144.46836926878362
+        },
+        {
+          "object": "J0727+1710",
+          "instrument": "NIRES",
+          "type": "dT7.0",
+          "amplitude": 78.52271620220392,
+          "train": 146.0799437216962,
+          "test": 146.0799437216962
+        },
+        {
+          "object": "J0616-6407",
+          "instrument": "X-SHOOTER",
+          "type": "esdT0.0",
+          "amplitude": 41.4380178262071,
+          "train": 159.07983954390193,
+          "test": 159.07983954390184
+        },
+        {
+          "object": "LHS6176B",
+          "instrument": "NIRES",
+          "type": "d/sdT7.5",
+          "amplitude": 76.7544927614353,
+          "train": 161.30364713305804,
+          "test": 161.30364713305806
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 28.554504237412004,
+          "train": 161.31174458757945,
+          "test": 161.31174458757943
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 70.59467531206109,
+          "train": 163.71902086736742,
+          "test": 163.7190208673674
+        },
+        {
+          "object": "J0415-0935",
+          "instrument": "NIRES",
+          "type": "dT8.0",
+          "amplitude": 83.09117798311088,
+          "train": 165.69266329527903,
+          "test": 165.692663295279
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 65.74480390969376,
+          "train": 167.39006611610216,
+          "test": 167.3900661161022
+        },
+        {
+          "object": "J0833+0052",
+          "instrument": "GNIRS",
+          "type": "d/sdT9.0",
+          "amplitude": 74.39768659588263,
+          "train": 174.75874908315396,
+          "test": 174.75874908315396
+        },
+        {
+          "object": "J0013+0634",
+          "instrument": "GNIRS-O",
+          "type": "sdT7.5",
+          "amplitude": 75.84429699151907,
+          "train": 187.24607140578848,
+          "test": 187.24607140578843
+        },
+        {
+          "object": "J0939-2448",
+          "instrument": "SpeX",
+          "type": "d/sdT8.0",
+          "amplitude": 77.3254486949397,
+          "train": 187.63129326936854,
+          "test": 187.63129326936854
+        },
+        {
+          "object": "J0722-0540",
+          "instrument": "NIRES",
+          "type": "dT9.0",
+          "amplitude": 86.80601659648369,
+          "train": 191.48150786007852,
+          "test": 191.4815078600785
+        },
+        {
+          "object": "J1416+1348B",
+          "instrument": "SpeX",
+          "type": "sdT7.0",
+          "amplitude": 71.77516746488814,
+          "train": 193.39860972557534,
+          "test": 193.39860972557534
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 52.93175912299117,
+          "train": 201.35502744271747,
+          "test": 201.35502744271747
+        }
+      ]
+    },
+    "old": {
+      "n_train": 59,
+      "n_test": 59,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J2112+3030",
+        "sd": "J2112-0529",
+        "esd": "J0616-6407"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 52.623048063824626,
+          "train": 78.97853827496422,
+          "test": 78.97853827496422
+        },
+        {
+          "object": "J1254-0122",
+          "instrument": "NIRES",
+          "type": "dT2.0",
+          "amplitude": 41.007347254880756,
+          "train": 81.50076471655393,
+          "test": 81.50076471655393
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 60.48125113498781,
+          "train": 82.36295689690333,
+          "test": 82.36295689690334
+        },
+        {
+          "object": "J2112-0529",
+          "instrument": "NIRES",
+          "type": "sdT1.0",
+          "amplitude": 45.47876464148376,
+          "train": 84.2422787721688,
+          "test": 84.24227877216879
+        },
+        {
+          "object": "J2112+3030",
+          "instrument": "NIRES",
+          "type": "d/sdT2.5",
+          "amplitude": 43.61906416231523,
+          "train": 84.78165492231142,
+          "test": 84.7816549223114
+        },
+        {
+          "object": "J0004-1336",
+          "instrument": "SpeX",
+          "type": "d/sdT2.0",
+          "amplitude": 43.885634164714325,
+          "train": 85.29795456174828,
+          "test": 85.29795456174827
+        },
+        {
+          "object": "J0301-2319",
+          "instrument": "SpeX",
+          "type": "d/sdT1.0",
+          "amplitude": 37.359344321890724,
+          "train": 87.21886803378739,
+          "test": 87.21886803378736
+        },
+        {
+          "object": "J0837-0000",
+          "instrument": "NIRES",
+          "type": "dT1.0",
+          "amplitude": 34.77211235899239,
+          "train": 87.30919856541621,
+          "test": 87.30919856541624
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 56.54315773786615,
+          "train": 87.66087390626241,
+          "test": 87.66087390626241
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 79.5563194913538,
+          "train": 88.47975849056297,
+          "test": 88.47975849056296
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 54.14287165274722,
+          "train": 89.00828906180985,
+          "test": 89.00828906180983
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 44.08848343883809,
+          "train": 89.28810370851673,
+          "test": 89.28810370851672
+        },
+        {
+          "object": "J0645-6646",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT0.0",
+          "amplitude": 35.516051361092416,
+          "train": 90.27277932790224,
+          "test": 90.27277932790224
+        },
+        {
+          "object": "J1524-2620",
+          "instrument": "NIRES",
+          "type": "sdT0.0",
+          "amplitude": 33.71831865102808,
+          "train": 93.48317400534364,
+          "test": 93.48317400534366
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 80.24702213408793,
+          "train": 98.12526216662667,
+          "test": 98.12526216662668
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 85.8546279690448,
+          "train": 99.76493406656927,
+          "test": 99.76493406656928
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 91.42984292382397,
+          "train": 101.1257158169326,
+          "test": 101.12571581693258
+        },
+        {
+          "object": "J0727+1710",
+          "instrument": "NIRES",
+          "type": "dT7.0",
+          "amplitude": 88.00466501179375,
+          "train": 107.85321015976831,
+          "test": 107.85321015976831
+        },
+        {
+          "object": "J0616-6407",
+          "instrument": "X-SHOOTER",
+          "type": "esdT0.0",
+          "amplitude": 45.848122111402304,
+          "train": 110.3265704317812,
+          "test": 110.32657043178119
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 31.67418008789389,
+          "train": 111.40313834449117,
+          "test": 111.40313834449117
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 79.05189859666996,
+          "train": 114.0668855062624,
+          "test": 114.0668855062624
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 73.37073060534098,
+          "train": 115.69872494873995,
+          "test": 115.69872494873995
+        },
+        {
+          "object": "LHS6176B",
+          "instrument": "NIRES",
+          "type": "d/sdT7.5",
+          "amplitude": 86.1301380456911,
+          "train": 117.99389603821744,
+          "test": 117.99389603821743
+        },
+        {
+          "object": "J0415-0935",
+          "instrument": "NIRES",
+          "type": "dT8.0",
+          "amplitude": 93.02990112714348,
+          "train": 122.04753081654994,
+          "test": 122.04753081654994
+        },
+        {
+          "object": "J0833+0052",
+          "instrument": "GNIRS",
+          "type": "d/sdT9.0",
+          "amplitude": 84.96875081858734,
+          "train": 126.61615350928554,
+          "test": 126.61615350928551
+        },
+        {
+          "object": "J0013+0634",
+          "instrument": "GNIRS-O",
+          "type": "sdT7.5",
+          "amplitude": 86.2591675140521,
+          "train": 129.3503641067897,
+          "test": 129.3503641067897
+        },
+        {
+          "object": "J1416+1348B",
+          "instrument": "SpeX",
+          "type": "sdT7.0",
+          "amplitude": 81.19698656930002,
+          "train": 132.7844369024387,
+          "test": 132.78443690243873
+        },
+        {
+          "object": "J0939-2448",
+          "instrument": "SpeX",
+          "type": "d/sdT8.0",
+          "amplitude": 87.50900644284718,
+          "train": 133.08878262123824,
+          "test": 133.08878262123827
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 58.08941992759456,
+          "train": 133.12972836882594,
+          "test": 133.12972836882588
+        },
+        {
+          "object": "J0722-0540",
+          "instrument": "NIRES",
+          "type": "dT9.0",
+          "amplitude": 97.04427798249401,
+          "train": 141.2720250539547,
+          "test": 141.27202505395468
+        }
+      ]
+    },
+    "additional": {
+      "n_train": 49,
+      "n_test": 49,
+      "best_by_family": {
+        "d": "J2254+3123",
+        "d/sd": "J2112+3030",
+        "sd": "J0623+0715",
+        "esd": "J0616-6407"
+      },
+      "ranked": [
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 45.716817739114305,
+          "train": 31.9388003673644,
+          "test": 31.9388003673644
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 60.35662493390348,
+          "train": 33.16243562400858,
+          "test": 33.16243562400858
+        },
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 38.40956736624359,
+          "train": 33.40258495838941,
+          "test": 33.40258495838941
+        },
+        {
+          "object": "J2112+3030",
+          "instrument": "NIRES",
+          "type": "d/sdT2.5",
+          "amplitude": 32.49850103639411,
+          "train": 34.35345650938572,
+          "test": 34.353456509385715
+        },
+        {
+          "object": "J0727+1710",
+          "instrument": "NIRES",
+          "type": "dT7.0",
+          "amplitude": 68.39904007261381,
+          "train": 34.65380510240191,
+          "test": 34.653805102401904
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 34.31503554543507,
+          "train": 34.6947529054027,
+          "test": 34.694752905402694
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 61.67039206681103,
+          "train": 34.85737705227731,
+          "test": 34.8573770522773
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 43.16527442703233,
+          "train": 35.448904037575105,
+          "test": 35.448904037575105
+        },
+        {
+          "object": "J2112-0529",
+          "instrument": "NIRES",
+          "type": "sdT1.0",
+          "amplitude": 33.39088059027818,
+          "train": 37.76625828172852,
+          "test": 37.76625828172852
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 42.42923925854604,
+          "train": 37.7760406708486,
+          "test": 37.7760406708486
+        },
+        {
+          "object": "J1254-0122",
+          "instrument": "NIRES",
+          "type": "dT2.0",
+          "amplitude": 28.956702764367076,
+          "train": 38.19996303886884,
+          "test": 38.19996303886883
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 69.40627103615304,
+          "train": 38.54657914166731,
+          "test": 38.5465791416673
+        },
+        {
+          "object": "J0004-1336",
+          "instrument": "SpeX",
+          "type": "d/sdT2.0",
+          "amplitude": 31.534509544052483,
+          "train": 38.588655602437214,
+          "test": 38.588655602437214
+        },
+        {
+          "object": "J0301-2319",
+          "instrument": "SpeX",
+          "type": "d/sdT1.0",
+          "amplitude": 26.5900804908868,
+          "train": 39.601195332780286,
+          "test": 39.601195332780286
+        },
+        {
+          "object": "LHS6176B",
+          "instrument": "NIRES",
+          "type": "d/sdT7.5",
+          "amplitude": 66.83498641497614,
+          "train": 39.92712572748158,
+          "test": 39.92712572748158
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 64.6118799563524,
+          "train": 40.19206548664996,
+          "test": 40.19206548664995
+        },
+        {
+          "object": "J0415-0935",
+          "instrument": "NIRES",
+          "type": "dT8.0",
+          "amplitude": 72.67120309833761,
+          "train": 40.49687947019218,
+          "test": 40.49687947019218
+        },
+        {
+          "object": "J0837-0000",
+          "instrument": "NIRES",
+          "type": "dT1.0",
+          "amplitude": 24.108650570419634,
+          "train": 42.003230334395155,
+          "test": 42.003230334395155
+        },
+        {
+          "object": "J0833+0052",
+          "instrument": "GNIRS",
+          "type": "d/sdT9.0",
+          "amplitude": 63.96788484075841,
+          "train": 44.14239889485528,
+          "test": 44.142398894855276
+        },
+        {
+          "object": "J1524-2620",
+          "instrument": "NIRES",
+          "type": "sdT0.0",
+          "amplitude": 23.87521870554327,
+          "train": 44.29812964490542,
+          "test": 44.29812964490542
+        },
+        {
+          "object": "J0645-6646",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT0.0",
+          "amplitude": 24.791072366546686,
+          "train": 44.36113240442198,
+          "test": 44.36113240442198
+        },
+        {
+          "object": "J0616-6407",
+          "instrument": "X-SHOOTER",
+          "type": "esdT0.0",
+          "amplitude": 35.99737545682406,
+          "train": 45.72806002664884,
+          "test": 45.728060026648855
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 60.78882467062153,
+          "train": 46.12667244686046,
+          "test": 46.12667244686046
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 24.7240130796591,
+          "train": 46.76832489332735,
+          "test": 46.76832489332736
+        },
+        {
+          "object": "J0722-0540",
+          "instrument": "NIRES",
+          "type": "dT9.0",
+          "amplitude": 76.49769388308638,
+          "train": 47.63102406542337,
+          "test": 47.63102406542337
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 56.653423596041925,
+          "train": 48.352042726374805,
+          "test": 48.3520427263748
+        },
+        {
+          "object": "J0939-2448",
+          "instrument": "SpeX",
+          "type": "d/sdT8.0",
+          "amplitude": 66.57450066967304,
+          "train": 51.10110218609067,
+          "test": 51.10110218609067
+        },
+        {
+          "object": "J0013+0634",
+          "instrument": "GNIRS-O",
+          "type": "sdT7.5",
+          "amplitude": 64.43451820805419,
+          "train": 54.00517254349507,
+          "test": 54.005172543495064
+        },
+        {
+          "object": "J1416+1348B",
+          "instrument": "SpeX",
+          "type": "sdT7.0",
+          "amplitude": 61.08567692732512,
+          "train": 57.0525929020732,
+          "test": 57.05259290207319
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 45.54229795497798,
+          "train": 65.85535319754139,
+          "test": 65.85535319754139
+        }
+      ]
+    },
+    "predict_additional": {
+      "n_train": 59,
+      "n_test": 49,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J2112+3030",
+        "sd": "J2112-0529",
+        "esd": "J0616-6407"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 52.623048063824626,
+          "train": 78.97853827496422,
+          "test": 45.10652986226619
+        },
+        {
+          "object": "J1254-0122",
+          "instrument": "NIRES",
+          "type": "dT2.0",
+          "amplitude": 41.007347254880756,
+          "train": 81.50076471655393,
+          "test": 52.171519954539846
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 60.48125113498781,
+          "train": 82.36295689690333,
+          "test": 41.00586555882744
+        },
+        {
+          "object": "J2112-0529",
+          "instrument": "NIRES",
+          "type": "sdT1.0",
+          "amplitude": 45.47876464148376,
+          "train": 84.2422787721688,
+          "test": 48.39534323568054
+        },
+        {
+          "object": "J2112+3030",
+          "instrument": "NIRES",
+          "type": "d/sdT2.5",
+          "amplitude": 43.61906416231523,
+          "train": 84.78165492231142,
+          "test": 44.24988241899241
+        },
+        {
+          "object": "J0004-1336",
+          "instrument": "SpeX",
+          "type": "d/sdT2.0",
+          "amplitude": 43.885634164714325,
+          "train": 85.29795456174828,
+          "test": 50.90454408385764
+        },
+        {
+          "object": "J0301-2319",
+          "instrument": "SpeX",
+          "type": "d/sdT1.0",
+          "amplitude": 37.359344321890724,
+          "train": 87.21886803378739,
+          "test": 52.604251400174185
+        },
+        {
+          "object": "J0837-0000",
+          "instrument": "NIRES",
+          "type": "dT1.0",
+          "amplitude": 34.77211235899239,
+          "train": 87.30919856541621,
+          "test": 57.04157315333529
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 56.54315773786615,
+          "train": 87.66087390626241,
+          "test": 43.46183801773996
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 79.5563194913538,
+          "train": 88.47975849056297,
+          "test": 41.83539905587534
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 54.14287165274722,
+          "train": 89.00828906180985,
+          "test": 43.95693556339484
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 44.08848343883809,
+          "train": 89.28810370851673,
+          "test": 41.52318331948191
+        },
+        {
+          "object": "J0645-6646",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT0.0",
+          "amplitude": 35.516051361092416,
+          "train": 90.27277932790224,
+          "test": 58.306221649149265
+        },
+        {
+          "object": "J1524-2620",
+          "instrument": "NIRES",
+          "type": "sdT0.0",
+          "amplitude": 33.71831865102808,
+          "train": 93.48317400534364,
+          "test": 56.973339542859954
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 80.24702213408793,
+          "train": 98.12526216662667,
+          "test": 42.48053292431313
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 85.8546279690448,
+          "train": 99.76493406656927,
+          "test": 48.69678635905511
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 91.42984292382397,
+          "train": 101.1257158169326,
+          "test": 46.63438178301402
+        },
+        {
+          "object": "J0727+1710",
+          "instrument": "NIRES",
+          "type": "dT7.0",
+          "amplitude": 88.00466501179375,
+          "train": 107.85321015976831,
+          "test": 41.57317850148193
+        },
+        {
+          "object": "J0616-6407",
+          "instrument": "X-SHOOTER",
+          "type": "esdT0.0",
+          "amplitude": 45.848122111402304,
+          "train": 110.3265704317812,
+          "test": 51.20545888047042
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 31.67418008789389,
+          "train": 111.40313834449117,
+          "test": 52.466152909327135
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 79.05189859666996,
+          "train": 114.0668855062624,
+          "test": 52.69273103583134
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 73.37073060534098,
+          "train": 115.69872494873995,
+          "test": 54.492372941120564
+        },
+        {
+          "object": "LHS6176B",
+          "instrument": "NIRES",
+          "type": "d/sdT7.5",
+          "amplitude": 86.1301380456911,
+          "train": 117.99389603821744,
+          "test": 46.50691579903007
+        },
+        {
+          "object": "J0415-0935",
+          "instrument": "NIRES",
+          "type": "dT8.0",
+          "amplitude": 93.02990112714348,
+          "train": 122.04753081654994,
+          "test": 46.64798185074981
+        },
+        {
+          "object": "J0833+0052",
+          "instrument": "GNIRS",
+          "type": "d/sdT9.0",
+          "amplitude": 84.96875081858734,
+          "train": 126.61615350928554,
+          "test": 52.19697138945125
+        },
+        {
+          "object": "J0013+0634",
+          "instrument": "GNIRS-O",
+          "type": "sdT7.5",
+          "amplitude": 86.2591675140521,
+          "train": 129.3503641067897,
+          "test": 61.44699576049854
+        },
+        {
+          "object": "J1416+1348B",
+          "instrument": "SpeX",
+          "type": "sdT7.0",
+          "amplitude": 81.19698656930002,
+          "train": 132.7844369024387,
+          "test": 63.75338339863109
+        },
+        {
+          "object": "J0939-2448",
+          "instrument": "SpeX",
+          "type": "d/sdT8.0",
+          "amplitude": 87.50900644284718,
+          "train": 133.08878262123824,
+          "test": 57.802295899156924
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 58.08941992759456,
+          "train": 133.12972836882594,
+          "test": 69.87946257479655
+        },
+        {
+          "object": "J0722-0540",
+          "instrument": "NIRES",
+          "type": "dT9.0",
+          "amplitude": 97.04427798249401,
+          "train": 141.2720250539547,
+          "test": 52.77041684886827
+        }
+      ]
+    },
+    "predict_seasons": [
+      {
+        "n_train": 78,
+        "n_test": 30,
+        "best_by_family": {
+          "d": "J2254+3123",
+          "d/sd": "J0021+1552",
+          "sd": "J1553+6934",
+          "esd": "J0616-6407"
+        },
+        "ranked": [
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 58.96199608608409,
+            "train": 73.79444951389061,
+            "test": 47.91439054451601
+          },
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 49.66846775274983,
+            "train": 75.22792447094076,
+            "test": 45.057307221273355
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 79.13603960968848,
+            "train": 77.8796338769406,
+            "test": 52.06467329074544
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 54.478109733940904,
+            "train": 77.92672115316866,
+            "test": 55.403783217656624
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 55.437617286096824,
+            "train": 80.25098064715341,
+            "test": 49.66670919130539
+          },
+          {
+            "object": "J2112+3030",
+            "instrument": "NIRES",
+            "type": "d/sdT2.5",
+            "amplitude": 41.4605621164049,
+            "train": 80.52991100641063,
+            "test": 45.453686354896426
+          },
+          {
+            "object": "J2112-0529",
+            "instrument": "NIRES",
+            "type": "sdT1.0",
+            "amplitude": 43.21634650817985,
+            "train": 80.59147772130383,
+            "test": 48.86652097833751
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 43.19579071601495,
+            "train": 81.09204620582999,
+            "test": 48.59744713206419
+          },
+          {
+            "object": "J1254-0122",
+            "instrument": "NIRES",
+            "type": "dT2.0",
+            "amplitude": 37.72446411071381,
+            "train": 82.97990370701588,
+            "test": 45.23978980414984
+          },
+          {
+            "object": "J0004-1336",
+            "instrument": "SpeX",
+            "type": "d/sdT2.0",
+            "amplitude": 40.964764483253674,
+            "train": 84.26926208553833,
+            "test": 47.55623360525539
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 80.31569846020889,
+            "train": 87.08288425870403,
+            "test": 53.57949557011071
+          },
+          {
+            "object": "J0301-2319",
+            "instrument": "SpeX",
+            "type": "d/sdT1.0",
+            "amplitude": 34.57098488751107,
+            "train": 87.39736336713231,
+            "test": 47.50814502760965
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 86.74968135630347,
+            "train": 89.64749969084963,
+            "test": 59.563061500243286
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 92.60936603196036,
+            "train": 90.12894141569811,
+            "test": 58.546570473620136
+          },
+          {
+            "object": "J0837-0000",
+            "instrument": "NIRES",
+            "type": "dT1.0",
+            "amplitude": 31.636235538581335,
+            "train": 90.71722590821452,
+            "test": 47.46694501378794
+          },
+          {
+            "object": "J0645-6646",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT0.0",
+            "amplitude": 32.55311640070035,
+            "train": 93.81539286659945,
+            "test": 49.28119046341194
+          },
+          {
+            "object": "J1524-2620",
+            "instrument": "NIRES",
+            "type": "sdT0.0",
+            "amplitude": 31.163514904299017,
+            "train": 95.3413249431241,
+            "test": 50.32636998154688
+          },
+          {
+            "object": "J0727+1710",
+            "instrument": "NIRES",
+            "type": "dT7.0",
+            "amplitude": 87.61763145023038,
+            "train": 98.75300494588433,
+            "test": 50.4057693018437
+          },
+          {
+            "object": "J0616-6407",
+            "instrument": "X-SHOOTER",
+            "type": "esdT0.0",
+            "amplitude": 46.169159121914994,
+            "train": 102.43769622622207,
+            "test": 59.46434596140662
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 31.188425383785834,
+            "train": 105.05440429806399,
+            "test": 58.08043891133816
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 80.7975997875738,
+            "train": 106.39385162426268,
+            "test": 61.75056814285007
+          },
+          {
+            "object": "LHS6176B",
+            "instrument": "NIRES",
+            "type": "d/sdT7.5",
+            "amplitude": 85.6184420576219,
+            "train": 111.52654305860699,
+            "test": 52.63480779400418
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 74.41630264876346,
+            "train": 112.31154486991562,
+            "test": 58.70029329967025
+          },
+          {
+            "object": "J0415-0935",
+            "instrument": "NIRES",
+            "type": "dT8.0",
+            "amplitude": 92.64710785042416,
+            "train": 116.37275251356901,
+            "test": 52.09590315990124
+          },
+          {
+            "object": "J0833+0052",
+            "instrument": "GNIRS",
+            "type": "d/sdT9.0",
+            "amplitude": 82.6615230679312,
+            "train": 122.62615044951808,
+            "test": 54.610305984081144
+          },
+          {
+            "object": "J0013+0634",
+            "instrument": "GNIRS-O",
+            "type": "sdT7.5",
+            "amplitude": 86.19931959605053,
+            "train": 128.39186297594642,
+            "test": 62.36479997452441
+          },
+          {
+            "object": "J0939-2448",
+            "instrument": "SpeX",
+            "type": "d/sdT8.0",
+            "amplitude": 87.22775088777323,
+            "train": 131.77408770627767,
+            "test": 58.93941595923472
+          },
+          {
+            "object": "J1416+1348B",
+            "instrument": "SpeX",
+            "type": "sdT7.0",
+            "amplitude": 81.2381293503058,
+            "train": 134.3193338358402,
+            "test": 62.245962655936474
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 59.62723360362921,
+            "train": 137.81693452707157,
+            "test": 66.3257259195509
+          },
+          {
+            "object": "J0722-0540",
+            "instrument": "NIRES",
+            "type": "dT9.0",
+            "amplitude": 95.78064885554421,
+            "train": 140.9969252196255,
+            "test": 52.45237509754492
+          }
+        ]
+      },
+      {
+        "n_train": 72,
+        "n_test": 36,
+        "best_by_family": {
+          "d": "J2254+3123",
+          "d/sd": "J2112+3030",
+          "sd": "J0623+0715",
+          "esd": "J0616-6407"
+        },
+        "ranked": [
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 51.15427962096707,
+            "train": 84.26866954925373,
+            "test": 35.40901021133927
+          },
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 43.307328800688985,
+            "train": 84.27772963169052,
+            "test": 35.06286124202179
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 67.50446660385013,
+            "train": 88.05918726138995,
+            "test": 38.64565262288412
+          },
+          {
+            "object": "J2112+3030",
+            "instrument": "NIRES",
+            "type": "d/sdT2.5",
+            "amplitude": 36.479847089838714,
+            "train": 88.30924108838906,
+            "test": 36.699953667233416
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 48.291744462586784,
+            "train": 88.64575036279348,
+            "test": 39.2406705930987
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 37.818158539016096,
+            "train": 89.42647991939609,
+            "test": 38.82000379836495
+          },
+          {
+            "object": "J2112-0529",
+            "instrument": "NIRES",
+            "type": "sdT1.0",
+            "amplitude": 37.391652440100636,
+            "train": 90.48353662671636,
+            "test": 38.1427535507478
+          },
+          {
+            "object": "J1254-0122",
+            "instrument": "NIRES",
+            "type": "dT2.0",
+            "amplitude": 32.791437412652456,
+            "train": 90.99447830768047,
+            "test": 37.15396484298288
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 46.622114860868514,
+            "train": 91.55722441827848,
+            "test": 39.25474345860154
+          },
+          {
+            "object": "J0004-1336",
+            "instrument": "SpeX",
+            "type": "d/sdT2.0",
+            "amplitude": 35.43382059940176,
+            "train": 92.14827586881023,
+            "test": 39.323358044810426
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 69.69532145283057,
+            "train": 93.38365546891218,
+            "test": 43.76339915508036
+          },
+          {
+            "object": "J0301-2319",
+            "instrument": "SpeX",
+            "type": "d/sdT1.0",
+            "amplitude": 29.975572362204634,
+            "train": 94.78144516481518,
+            "test": 39.94422589956753
+          },
+          {
+            "object": "J0837-0000",
+            "instrument": "NIRES",
+            "type": "dT1.0",
+            "amplitude": 27.27021931722291,
+            "train": 98.0023297225476,
+            "test": 40.5167302359556
+          },
+          {
+            "object": "J0727+1710",
+            "instrument": "NIRES",
+            "type": "dT7.0",
+            "amplitude": 76.21742773500694,
+            "train": 98.2336210746946,
+            "test": 48.04412844909122
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 78.038151953952,
+            "train": 98.39993104603707,
+            "test": 45.85249642846727
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 73.35779183746205,
+            "train": 98.98857926655943,
+            "test": 45.735172353520525
+          },
+          {
+            "object": "J0645-6646",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT0.0",
+            "amplitude": 28.035497061666803,
+            "train": 100.1085472619179,
+            "test": 43.18495823375443
+          },
+          {
+            "object": "J1524-2620",
+            "instrument": "NIRES",
+            "type": "sdT0.0",
+            "amplitude": 26.89578488284742,
+            "train": 101.4876616056328,
+            "test": 44.16979656230315
+          },
+          {
+            "object": "J0616-6407",
+            "instrument": "X-SHOOTER",
+            "type": "esdT0.0",
+            "amplitude": 40.286442570893946,
+            "train": 105.93977445434797,
+            "test": 53.307266911721676
+          },
+          {
+            "object": "LHS6176B",
+            "instrument": "NIRES",
+            "type": "d/sdT7.5",
+            "amplitude": 75.88567568587814,
+            "train": 106.19276755734879,
+            "test": 55.138334444313266
+          },
+          {
+            "object": "J0415-0935",
+            "instrument": "NIRES",
+            "type": "dT8.0",
+            "amplitude": 81.31921384946493,
+            "train": 108.68696647446025,
+            "test": 57.10114820179593
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 68.95214169995182,
+            "train": 110.18584595243988,
+            "test": 53.64786651477193
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 64.58763311325566,
+            "train": 111.42203903824559,
+            "test": 56.03252232515504
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 26.884567360820117,
+            "train": 111.50806900261568,
+            "test": 50.53650810804961
+          },
+          {
+            "object": "J0833+0052",
+            "instrument": "GNIRS",
+            "type": "d/sdT9.0",
+            "amplitude": 74.20254674988392,
+            "train": 113.40645429684605,
+            "test": 61.35367637412793
+          },
+          {
+            "object": "J0722-0540",
+            "instrument": "NIRES",
+            "type": "dT9.0",
+            "amplitude": 86.77144577477554,
+            "train": 121.51734145414,
+            "test": 69.96419560476335
+          },
+          {
+            "object": "J0939-2448",
+            "instrument": "SpeX",
+            "type": "d/sdT8.0",
+            "amplitude": 76.83562126998332,
+            "train": 122.72347216575724,
+            "test": 64.91536292293269
+          },
+          {
+            "object": "J0013+0634",
+            "instrument": "GNIRS-O",
+            "type": "sdT7.5",
+            "amplitude": 75.29266662879029,
+            "train": 122.98507905683702,
+            "test": 64.27095499096073
+          },
+          {
+            "object": "J1416+1348B",
+            "instrument": "SpeX",
+            "type": "sdT7.0",
+            "amplitude": 71.25261383541216,
+            "train": 127.83534498849268,
+            "test": 65.57292107960886
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 51.327855990523304,
+            "train": 137.36673119268195,
+            "test": 64.1482627897797
+          }
+        ]
+      },
+      {
+        "n_train": 66,
+        "n_test": 42,
+        "best_by_family": {
+          "d": "J1209-1004",
+          "d/sd": "J2112+3030",
+          "sd": "J2112-0529",
+          "esd": "J1810-1010"
+        },
+        "ranked": [
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 44.470697290066575,
+            "train": 75.62888509667938,
+            "test": 43.146053128301695
+          },
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 50.482038265229534,
+            "train": 77.55749821950084,
+            "test": 42.45410609579062
+          },
+          {
+            "object": "J2112+3030",
+            "instrument": "NIRES",
+            "type": "d/sdT2.5",
+            "amplitude": 37.0460167055162,
+            "train": 78.19010312460877,
+            "test": 46.50399295730503
+          },
+          {
+            "object": "J1254-0122",
+            "instrument": "NIRES",
+            "type": "dT2.0",
+            "amplitude": 35.1187182166315,
+            "train": 78.2278612807083,
+            "test": 48.7389072361741
+          },
+          {
+            "object": "J2112-0529",
+            "instrument": "NIRES",
+            "type": "sdT1.0",
+            "amplitude": 38.76179676516692,
+            "train": 82.28308875389672,
+            "test": 45.58594070155911
+          },
+          {
+            "object": "J0004-1336",
+            "instrument": "SpeX",
+            "type": "d/sdT2.0",
+            "amplitude": 37.56684090987935,
+            "train": 82.40818377070066,
+            "test": 47.96972257394935
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 65.0568925393343,
+            "train": 82.7913412569039,
+            "test": 44.95851004837505
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 37.723385217786806,
+            "train": 82.8083434144139,
+            "test": 45.494455019459785
+          },
+          {
+            "object": "J0301-2319",
+            "instrument": "SpeX",
+            "type": "d/sdT1.0",
+            "amplitude": 31.97673211435982,
+            "train": 83.22884917256745,
+            "test": 50.36265198311752
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 47.27696225785087,
+            "train": 83.40475194110186,
+            "test": 45.00185354736015
+          },
+          {
+            "object": "J0837-0000",
+            "instrument": "NIRES",
+            "type": "dT1.0",
+            "amplitude": 29.95607315723321,
+            "train": 83.49251668088974,
+            "test": 53.59148433354957
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 45.60190945349963,
+            "train": 87.75978248373657,
+            "test": 43.651083014968734
+          },
+          {
+            "object": "J0645-6646",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT0.0",
+            "amplitude": 30.61566585662699,
+            "train": 88.01779230429777,
+            "test": 53.897612436352375
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 64.63947194266888,
+            "train": 89.54624680468766,
+            "test": 49.6299013125977
+          },
+          {
+            "object": "J1524-2620",
+            "instrument": "NIRES",
+            "type": "sdT0.0",
+            "amplitude": 29.015601347259224,
+            "train": 90.21552040798066,
+            "test": 54.197672487007075
+          },
+          {
+            "object": "J0727+1710",
+            "instrument": "NIRES",
+            "type": "dT7.0",
+            "amplitude": 72.0351638756839,
+            "train": 91.96953229609085,
+            "test": 55.67698291561371
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 73.00901797926723,
+            "train": 94.53540340278262,
+            "test": 51.66867051903679
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 68.0604284930937,
+            "train": 95.3765671929726,
+            "test": 51.54622281112028
+          },
+          {
+            "object": "LHS6176B",
+            "instrument": "NIRES",
+            "type": "d/sdT7.5",
+            "amplitude": 69.25556529044552,
+            "train": 101.58636032335644,
+            "test": 61.76260546780273
+          },
+          {
+            "object": "J0415-0935",
+            "instrument": "NIRES",
+            "type": "dT8.0",
+            "amplitude": 75.77921461496257,
+            "train": 103.35253333579891,
+            "test": 63.965455559634776
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 27.390721658312366,
+            "train": 104.05349123621065,
+            "test": 57.61417002053531
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 62.71666951697874,
+            "train": 106.08854512419465,
+            "test": 60.26884556994167
+          },
+          {
+            "object": "J0616-6407",
+            "instrument": "X-SHOOTER",
+            "type": "esdT0.0",
+            "amplitude": 37.66936748548665,
+            "train": 106.58673781496812,
+            "test": 54.283823227107376
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 58.75546846388123,
+            "train": 107.01695742670405,
+            "test": 62.726014551167914
+          },
+          {
+            "object": "J0833+0052",
+            "instrument": "GNIRS",
+            "type": "d/sdT9.0",
+            "amplitude": 66.77432362144461,
+            "train": 110.39309635744169,
+            "test": 66.4741826894086
+          },
+          {
+            "object": "J0939-2448",
+            "instrument": "SpeX",
+            "type": "d/sdT8.0",
+            "amplitude": 68.81415866608712,
+            "train": 117.16561433563282,
+            "test": 72.74277162234738
+          },
+          {
+            "object": "J0722-0540",
+            "instrument": "NIRES",
+            "type": "dT9.0",
+            "amplitude": 78.5287787322599,
+            "train": 118.01768716720139,
+            "test": 75.13767185730826
+          },
+          {
+            "object": "J0013+0634",
+            "instrument": "GNIRS-O",
+            "type": "sdT7.5",
+            "amplitude": 66.9141278220179,
+            "train": 118.99560913326756,
+            "test": 70.86140636254167
+          },
+          {
+            "object": "J1416+1348B",
+            "instrument": "SpeX",
+            "type": "sdT7.0",
+            "amplitude": 63.6388390865841,
+            "train": 120.92247490446806,
+            "test": 74.81716957878248
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 47.94114021926402,
+            "train": 124.49831247401643,
+            "test": 78.4054663049484
+          }
+        ]
+      }
+    ]
+  },
+  "mid_t": {
+    "eligible_before_coverage": 123,
+    "wavelength_range_um": [
+      1.022736,
+      2.298482
+    ],
+    "all": {
+      "n_train": 108,
+      "n_test": 108,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J0021+1552",
+        "sd": "J0623+0715",
+        "esd": "J1810-1010"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 45.87985329423956,
+          "train": 118.53245356388636,
+          "test": 118.53245356388634
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 53.60081325909933,
+          "train": 119.14343993723006,
+          "test": 119.14343993723006
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 70.54113896808065,
+          "train": 126.24278385444715,
+          "test": 126.24278385444715
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 50.40914616136651,
+          "train": 127.44863070696458,
+          "test": 127.44863070696455
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 39.6557439675791,
+          "train": 127.71425787785954,
+          "test": 127.71425787785955
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 48.98250200876418,
+          "train": 130.24226890124535,
+          "test": 130.24226890124532
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 71.46286257033942,
+          "train": 137.00110374935758,
+          "test": 137.00110374935758
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 81.0224835249647,
+          "train": 143.93816220886407,
+          "test": 143.93816220886401
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 75.88019687087602,
+          "train": 144.46836926878368,
+          "test": 144.46836926878362
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 28.554504237412004,
+          "train": 161.31174458757945,
+          "test": 161.31174458757943
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 70.59467531206109,
+          "train": 163.71902086736742,
+          "test": 163.7190208673674
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 65.74480390969376,
+          "train": 167.39006611610216,
+          "test": 167.3900661161022
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 52.93175912299117,
+          "train": 201.35502744271747,
+          "test": 201.35502744271747
+        }
+      ]
+    },
+    "old": {
+      "n_train": 59,
+      "n_test": 59,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J0021+1552",
+        "sd": "J1553+6934",
+        "esd": "J1810-1010"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 52.62304806382465,
+          "train": 78.97853827496424,
+          "test": 78.97853827496422
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 60.481251134987794,
+          "train": 82.36295689690334,
+          "test": 82.36295689690333
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 56.54315773786616,
+          "train": 87.6608739062624,
+          "test": 87.66087390626241
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 79.55631949135379,
+          "train": 88.47975849056296,
+          "test": 88.47975849056296
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 54.142871652747225,
+          "train": 89.00828906180983,
+          "test": 89.00828906180983
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 44.08848343883809,
+          "train": 89.28810370851673,
+          "test": 89.28810370851672
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 80.24702213408794,
+          "train": 98.12526216662667,
+          "test": 98.1252621666267
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 85.8546279690448,
+          "train": 99.76493406656927,
+          "test": 99.76493406656928
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 91.42984292382398,
+          "train": 101.12571581693257,
+          "test": 101.12571581693257
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 31.67418008789389,
+          "train": 111.40313834449117,
+          "test": 111.40313834449117
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 79.05189859666999,
+          "train": 114.06688550626237,
+          "test": 114.06688550626234
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 73.37073060534098,
+          "train": 115.69872494873995,
+          "test": 115.69872494873995
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 58.08941992759454,
+          "train": 133.1297283688259,
+          "test": 133.1297283688259
+        }
+      ]
+    },
+    "additional": {
+      "n_train": 49,
+      "n_test": 49,
+      "best_by_family": {
+        "d": "J2254+3123",
+        "d/sd": "J2013-0326",
+        "sd": "J0623+0715",
+        "esd": "J1810-1010"
+      },
+      "ranked": [
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 45.71681773911428,
+          "train": 31.938800367364408,
+          "test": 31.938800367364408
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 60.35662493390346,
+          "train": 33.16243562400857,
+          "test": 33.16243562400857
+        },
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 38.40956736624359,
+          "train": 33.40258495838941,
+          "test": 33.40258495838941
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 34.31503554543507,
+          "train": 34.6947529054027,
+          "test": 34.694752905402694
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 61.67039206681105,
+          "train": 34.85737705227731,
+          "test": 34.85737705227731
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 43.165274427032315,
+          "train": 35.44890403757512,
+          "test": 35.448904037575126
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 42.42923925854604,
+          "train": 37.7760406708486,
+          "test": 37.7760406708486
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 69.40627103615302,
+          "train": 38.54657914166731,
+          "test": 38.546579141667316
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 64.61187995635237,
+          "train": 40.19206548664995,
+          "test": 40.19206548664995
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 60.78882467062151,
+          "train": 46.126672446860475,
+          "test": 46.12667244686046
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 24.72401307965909,
+          "train": 46.76832489332736,
+          "test": 46.76832489332736
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 56.653423596041925,
+          "train": 48.352042726374805,
+          "test": 48.3520427263748
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 45.54229795497797,
+          "train": 65.85535319754139,
+          "test": 65.85535319754138
+        }
+      ]
+    },
+    "predict_additional": {
+      "n_train": 59,
+      "n_test": 49,
+      "best_by_family": {
+        "d": "J1209-1004",
+        "d/sd": "J0021+1552",
+        "sd": "J1553+6934",
+        "esd": "J1810-1010"
+      },
+      "ranked": [
+        {
+          "object": "J1209-1004",
+          "instrument": "NIRES",
+          "type": "dT3.0",
+          "amplitude": 52.62304806382465,
+          "train": 78.97853827496424,
+          "test": 45.106529862266235
+        },
+        {
+          "object": "J2254+3123",
+          "instrument": "NIRES",
+          "type": "dT4.0",
+          "amplitude": 60.481251134987794,
+          "train": 82.36295689690334,
+          "test": 41.005865558827416
+        },
+        {
+          "object": "J0021+1552",
+          "instrument": "X-SHOOTER",
+          "type": "d/sdT4.0",
+          "amplitude": 56.54315773786616,
+          "train": 87.6608739062624,
+          "test": 43.46183801773997
+        },
+        {
+          "object": "J1503+2525",
+          "instrument": "NIRES",
+          "type": "dT5.0",
+          "amplitude": 79.55631949135379,
+          "train": 88.47975849056296,
+          "test": 41.835399055875314
+        },
+        {
+          "object": "J1553+6934",
+          "instrument": "NIRES",
+          "type": "sdT4.0",
+          "amplitude": 54.142871652747225,
+          "train": 89.00828906180983,
+          "test": 43.95693556339485
+        },
+        {
+          "object": "J0623+0715",
+          "instrument": "NIRES",
+          "type": "sdT3.0",
+          "amplitude": 44.08848343883809,
+          "train": 89.28810370851673,
+          "test": 41.52318331948191
+        },
+        {
+          "object": "J2013-0326",
+          "instrument": "NIRES",
+          "type": "d/sdT6.0",
+          "amplitude": 80.24702213408794,
+          "train": 98.12526216662667,
+          "test": 42.48053292431314
+        },
+        {
+          "object": "GJ576B",
+          "instrument": "NIRES",
+          "type": "d/sdT5.5",
+          "amplitude": 85.8546279690448,
+          "train": 99.76493406656927,
+          "test": 48.69678635905511
+        },
+        {
+          "object": "J1624+0029",
+          "instrument": "NIRES",
+          "type": "dT6.0",
+          "amplitude": 91.42984292382398,
+          "train": 101.12571581693257,
+          "test": 46.63438178301402
+        },
+        {
+          "object": "J1810-1010",
+          "instrument": "OSIRIS+EMIR+TripleSpec",
+          "type": "esdT3.0",
+          "amplitude": 31.67418008789389,
+          "train": 111.40313834449117,
+          "test": 52.466152909327135
+        },
+        {
+          "object": "J0937+2931",
+          "instrument": "SpeX",
+          "type": "sdT6.0",
+          "amplitude": 79.05189859666999,
+          "train": 114.06688550626237,
+          "test": 52.69273103583136
+        },
+        {
+          "object": "J1130-1158",
+          "instrument": "ARCoIRIS",
+          "type": "sdT5.5",
+          "amplitude": 73.37073060534098,
+          "train": 115.69872494873995,
+          "test": 54.492372941120564
+        },
+        {
+          "object": "J0414-5854",
+          "instrument": "FIRE",
+          "type": "esdT6.0",
+          "amplitude": 58.08941992759454,
+          "train": 133.1297283688259,
+          "test": 69.87946257479653
+        }
+      ]
+    },
+    "predict_seasons": [
+      {
+        "n_train": 78,
+        "n_test": 30,
+        "best_by_family": {
+          "d": "J2254+3123",
+          "d/sd": "J0021+1552",
+          "sd": "J1553+6934",
+          "esd": "J1810-1010"
+        },
+        "ranked": [
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 58.96199608608411,
+            "train": 73.79444951389061,
+            "test": 47.91439054451604
+          },
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 49.66846775274984,
+            "train": 75.22792447094076,
+            "test": 45.05730722127338
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 79.13603960968847,
+            "train": 77.8796338769406,
+            "test": 52.06467329074543
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 54.47810973394091,
+            "train": 77.92672115316867,
+            "test": 55.40378321765664
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 55.43761728609683,
+            "train": 80.25098064715341,
+            "test": 49.66670919130539
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 43.19579071601496,
+            "train": 81.09204620582997,
+            "test": 48.59744713206422
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 80.31569846020888,
+            "train": 87.08288425870404,
+            "test": 53.57949557011071
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 86.74968135630347,
+            "train": 89.64749969084963,
+            "test": 59.563061500243286
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 92.60936603196036,
+            "train": 90.12894141569811,
+            "test": 58.546570473620136
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 31.188425383785845,
+            "train": 105.054404298064,
+            "test": 58.080438911338206
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 80.7975997875738,
+            "train": 106.39385162426268,
+            "test": 61.75056814285007
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 74.41630264876345,
+            "train": 112.31154486991564,
+            "test": 58.70029329967023
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 59.627233603629186,
+            "train": 137.81693452707154,
+            "test": 66.32572591955089
+          }
+        ]
+      },
+      {
+        "n_train": 72,
+        "n_test": 36,
+        "best_by_family": {
+          "d": "J2254+3123",
+          "d/sd": "J0021+1552",
+          "sd": "J0623+0715",
+          "esd": "J1810-1010"
+        },
+        "ranked": [
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 51.154279620967095,
+            "train": 84.2686695492537,
+            "test": 35.40901021133925
+          },
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 43.30732880068899,
+            "train": 84.27772963169052,
+            "test": 35.062861242021775
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 67.50446660385013,
+            "train": 88.05918726138995,
+            "test": 38.64565262288412
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 48.29174446258678,
+            "train": 88.64575036279346,
+            "test": 39.240670593098706
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 37.818158539016096,
+            "train": 89.42647991939609,
+            "test": 38.82000379836495
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 46.62211486086854,
+            "train": 91.55722441827841,
+            "test": 39.254743458601524
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 69.69532145283056,
+            "train": 93.3836554689122,
+            "test": 43.76339915508035
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 78.038151953952,
+            "train": 98.39993104603707,
+            "test": 45.85249642846727
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 73.35779183746202,
+            "train": 98.98857926655943,
+            "test": 45.73517235352052
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 68.95214169995181,
+            "train": 110.18584595243988,
+            "test": 53.647866514771934
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 64.58763311325563,
+            "train": 111.42203903824556,
+            "test": 56.032522325155036
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 26.884567360820117,
+            "train": 111.50806900261568,
+            "test": 50.53650810804961
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 51.3278559905233,
+            "train": 137.36673119268193,
+            "test": 64.1482627897797
+          }
+        ]
+      },
+      {
+        "n_train": 66,
+        "n_test": 42,
+        "best_by_family": {
+          "d": "J1209-1004",
+          "d/sd": "J0021+1552",
+          "sd": "J0623+0715",
+          "esd": "J1810-1010"
+        },
+        "ranked": [
+          {
+            "object": "J1209-1004",
+            "instrument": "NIRES",
+            "type": "dT3.0",
+            "amplitude": 44.47069729006659,
+            "train": 75.6288850966794,
+            "test": 43.146053128301695
+          },
+          {
+            "object": "J2254+3123",
+            "instrument": "NIRES",
+            "type": "dT4.0",
+            "amplitude": 50.482038265229534,
+            "train": 77.55749821950084,
+            "test": 42.45410609579062
+          },
+          {
+            "object": "J1503+2525",
+            "instrument": "NIRES",
+            "type": "dT5.0",
+            "amplitude": 65.05689253933429,
+            "train": 82.79134125690392,
+            "test": 44.95851004837506
+          },
+          {
+            "object": "J0623+0715",
+            "instrument": "NIRES",
+            "type": "sdT3.0",
+            "amplitude": 37.723385217786806,
+            "train": 82.8083434144139,
+            "test": 45.494455019459785
+          },
+          {
+            "object": "J0021+1552",
+            "instrument": "X-SHOOTER",
+            "type": "d/sdT4.0",
+            "amplitude": 47.276962257850876,
+            "train": 83.40475194110185,
+            "test": 45.001853547360135
+          },
+          {
+            "object": "J1553+6934",
+            "instrument": "NIRES",
+            "type": "sdT4.0",
+            "amplitude": 45.60190945349963,
+            "train": 87.75978248373657,
+            "test": 43.651083014968734
+          },
+          {
+            "object": "J2013-0326",
+            "instrument": "NIRES",
+            "type": "d/sdT6.0",
+            "amplitude": 64.63947194266886,
+            "train": 89.54624680468766,
+            "test": 49.62990131259772
+          },
+          {
+            "object": "J1624+0029",
+            "instrument": "NIRES",
+            "type": "dT6.0",
+            "amplitude": 73.00901797926724,
+            "train": 94.53540340278262,
+            "test": 51.66867051903678
+          },
+          {
+            "object": "GJ576B",
+            "instrument": "NIRES",
+            "type": "d/sdT5.5",
+            "amplitude": 68.06042849309368,
+            "train": 95.37656719297262,
+            "test": 51.54622281112028
+          },
+          {
+            "object": "J1810-1010",
+            "instrument": "OSIRIS+EMIR+TripleSpec",
+            "type": "esdT3.0",
+            "amplitude": 27.390721658312366,
+            "train": 104.05349123621065,
+            "test": 57.61417002053531
+          },
+          {
+            "object": "J0937+2931",
+            "instrument": "SpeX",
+            "type": "sdT6.0",
+            "amplitude": 62.71666951697874,
+            "train": 106.08854512419465,
+            "test": 60.26884556994167
+          },
+          {
+            "object": "J1130-1158",
+            "instrument": "ARCoIRIS",
+            "type": "sdT5.5",
+            "amplitude": 58.75546846388121,
+            "train": 107.01695742670407,
+            "test": 62.726014551167935
+          },
+          {
+            "object": "J0414-5854",
+            "instrument": "FIRE",
+            "type": "esdT6.0",
+            "amplitude": 47.94114021926403,
+            "train": 124.49831247401642,
+            "test": 78.40546630494839
+          }
+        ]
+      }
+    ]
+  }
+}
