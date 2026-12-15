@@ -1,0 +1,1 @@
+http://vsa.roe.ac.uk/cgi-bin/getFImage.cgi?file=%2Fdisk63%2Fvsa%2Fingest%2Ffits%2F20091211_v1.5%2Fv20091211_00371_st.fit;mfid=5440422;extNo=15;lx=150;hx=949;ly=157;hy=956;rf=0;flip=0;uniq=5440422_16_214;xpos=400;ypos=400;band=Ks;ra=%2B22.2007434;dec=-45.0941988

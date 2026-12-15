@@ -1,0 +1,18 @@
+{
+  "splat/db/source_data.csv": {
+    "rows": 2715,
+    "positions": 2713,
+    "nearest_arcsec_and_name": [
+      1678.5075119787643,
+      "2MASS J01303563-4445411A"
+    ]
+  },
+  "splat/resources/Spectra/Public/SPEX-PRISM/sources.csv": {
+    "rows": 2715,
+    "positions": 2713,
+    "nearest_arcsec_and_name": [
+      1678.5075119787643,
+      "2MASS J01303563-4445411A"
+    ]
+  }
+}

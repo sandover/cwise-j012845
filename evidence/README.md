@@ -56,6 +56,12 @@ I centered the [new cone queries](search/refresh/query.py) at the [December 19 f
 
 The [ESO ObsCore search](search/refresh/eso.py) found [no reduced spectrum or cube](search/refresh/eso.csv) with a center within a 2′ square around the forecast. Off-center coverage remains possible. The legacy IRTF search host failed to resolve. The prior Gemini query required login. No independent spectrum emerged from these checks.
 
+### Public IRTF data and remaining access gaps
+
+The [IRSA searches](search/spex/queries.json) yielded no [post-2016 observations](search/spex/irtf-observations.csv) or [MEarth spectra](search/spex/irtf-mearth.csv) near the track. In the [SPLAT 1.14 release](https://pypi.org/project/splat/1.14/), two overlapping source indexes each contain 2,715 rows with 2,713 usable coordinates. Their [nearest entry](search/spex/matches.json) is over 1,678″ away. Run `python evidence/search/spex/check.py /path/to/splat-1.14-py3-none-any.whl` to compare the bundled indexes without installing the package. This does not exclude an observation missing from those indexes.
+
+An independent observer with [Gemini archive access](https://archive.gemini.edu/help/index.html) can check the [120″ position query](https://archive.gemini.edu/searchform/canonical/ra=22.188581/dec=-45.096700/sr=120) and compare the slit or field at the exposure time. For the [IRTF legacy archive](https://irtfdata.ifa.hawaii.edu/search/), use RA 1.4792387 hours, Dec −45.0967005°, radius 0.02°, semesters 2000B–2016A. Incomplete access prevents a negative result for either archive.
+
 ## Replay
 
 Install the [requirements](../requirements.txt). For the spectral extraction, save the 409 [IRSA cutouts](spx/cutouts.csv) under the filenames in the table in a separate directory. Check their SHA-256 values. The URLs request 0.028° cutouts centered on the optical prediction. Each fit uses the detector response and noise map stored in the FITS file. A [CatWISE2020 neighborhood](spx/neighbors.csv) supplies nearby sources with W2 signal-to-noise at least four and magnitude at most 18. Adopt zero motion for neighbors below four times the quoted motion uncertainty. [Extraction](spx/extract.py) recomputes the central and offset measurements and checks wavelengths, fluxes and errors against both compressed flux tables. Fourteen files contribute offset fits only, leaving 395 central fluxes. Use `--subset` for partial coverage.
@@ -82,4 +88,4 @@ python sensitivity.py /absolute/path/to/cutouts
 python plot.py
 ```
 
-Tested with Python 3.13, NumPy 2.5.5, SciPy 1.18.1, Astropy 8.0.3 and Matplotlib 3.11.2. The Gaia, VISTA, 2MASS and prior-search files are saved results. The spectral controls start from extracted fluxes. The WISE replay starts from archive pixels. WISE and NEOWISE data come from NASA/IPAC IRSA. The source measurements and catalog work belong to their original survey teams.
+Tested with Python 3.13, NumPy 2.5.5, SciPy 1.18.1, Astropy 8.0.3 and Matplotlib 3.11.2. The [optical and near-infrared replay](pixels/README.md) starts from calibrated images and saved calibration inputs. Prior searches and alternative Gaia registrations include saved results. The spectral controls start from extracted fluxes. The WISE replay starts from archive pixels. WISE and NEOWISE data come from NASA/IPAC IRSA. The source measurements and catalog work belong to their original survey teams.
