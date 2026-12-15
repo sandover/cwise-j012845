@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the version used and credit the original surveys and template authors listed in README.md."
+title: "CWISE J012845.26−450548.0 – Evidence for a candidate mid-T classification"
+type: dataset
+authors:
+  - family-names: Harvey
+    given-names: Brandon
+repository-code: "https://github.com/sandover/cwise-j012845"

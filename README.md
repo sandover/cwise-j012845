@@ -1,19 +1,34 @@
-# A candidate mid-T dwarf in the southern sky
+# CWISE J012845.26−450548.0
 
-**CWISE J012845.26−450548.0 moves about 0.42 arcseconds each year. Its infrared spectrum most closely resembles a T4 standard.** A T dwarf spectrum predicted the observations in each of three seasons better than the M or L alternatives we tested.
+**A candidate mid-T dwarf moving 0.43 arcseconds per year.** The source is already in CatWISE2020. Its near-infrared spectrum most closely matches a T4 standard. A T template predicted all three withheld observing seasons better than the M and L alternatives tested. The distance remains uncertain.
 
-![Observed flux and predictions for withheld seasons](spectrum.png)
+[Check the spectrum](REPLAY.md) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
 
-## What the evidence supports
+![SPHEREx fluxes with L and T templates and scores for three held-out seasons](spectrum.png)
 
-The source appears in CatWISE2020 (unWISE key 0213m455o0022454r02), VHS DR7 (473407684377) and DES DR2 (1175002021). The earlier AllWISE position J012845.06−450548.1 agrees with the motion. We found no earlier published classification in the records checked through December 14, 2026. Those searches cannot establish priority. We propose a candidate spectral classification of a cataloged source.
+## What the data tell us
 
-The [395 SPHEREx measurements](data/spectrum.csv) include 123 usable for the main comparison with ground-based standards. The peak in a joint position search lies on the predicted moving position to within the 1″ grid spacing. An expanded library favors T4.5. Comparisons with metal-poor objects favor ordinary mid-T spectra overall, with some mild subdwarfs close behind. [Methods and checks](METHODS.md)
+**Identity.** The motion links CatWISE2020 (unWISE key 0213m455o0022454r02), AllWISE J012845.06−450548.1, VHS DR7 473407684377 and DES DR2 1175002021. A [joint position test](data/locate.json) on a grid with 1″ spacing peaks at the moving prediction. A close blend remains possible. Searches through December 14, 2026, including [UltracoolSheet](https://zenodo.org/records/15802304), SIMPLE and [SPIFF QR2](https://zenodo.org/records/19051216), found no earlier classification in the records checked. This cannot establish priority.
 
-The distance remains uncertain. A fit to 20 nights gives 84 ± 34 milliarcseconds of parallax. Fitting 30 calibrated DECam images directly gives a lower best fit of 48 milliarcseconds. The analyses share observations. The object would lie about 66 parsecs away if it resembled the median of 64 comparison dwarfs in brightness. At that distance it would move across the line of sight at about 133 km/s. Both values depend on that assumption.
+**Classification.** Of [395 SPHEREx flux measurements](data/spectrum.csv), 123 at distinct observation IDs pass the wavelength cuts for ground-based comparison. The [best standard](results.json) is T4. A [wider library](challenge.json) favors T4.5. A [separate comparison](metal.json) favors ordinary mid-T spectra overall, though mildly metal-poor examples remain plausible. A spectrum from another instrument covering 1–2.4 µm could test the subtype and K-band shape.
 
-## Independent checks
+**Distance.** A [fit to 21 positions on 20 nights](astrometry/README.md) gives 84 ± 34 milliarcseconds of parallax. A [direct fit to 30 calibrated DECam images](data/pixels.json), including weaker frames, gives a lower best value of 48 milliarcseconds. The analyses share observations. If this source matched the typical luminosity of [64 comparison dwarfs](data/analogs.csv), its distance would be about 66 parsecs and its transverse speed about 133 km/s. Neither is a measurement. [Assumptions and sensitivity tests](METHODS.md)
 
-An independent 1–2.4 µm spectrum could test the subtype and the shape of the K band. Infrared positions from the same camera around June and December can separate proper motion from annual parallax. The [pointing estimates](data/forecast.csv) show three hypotheses for the amplitude. Use these for acquisition only.
+## Reproduce the evidence
 
-Run `python3 verify.py` with standard Python to check file integrity and reproduce the score comparison. The [analysis instructions](METHODS.md) explain how to refit the spectra with external templates.
+Run from the root of a clean checkout. The first command needs only Python 3. It verifies file integrity and data selection, then reconstructs the three full-sample scores from the saved predictions.
+
+```sh
+python3 -I verify.py
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -I astrometry/check.py
+```
+
+The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. Image extraction, localization, direct pixel fits and artificial-source trials are documented results. The raw image reductions are outside this release.
+
+## Sources and credit
+
+[CatWISE2020](https://doi.org/10.3847/1538-4365/abd805) · [ESO VHS](https://doi.eso.org/10.18727/archive/57) · [NOIRLab DECam](https://astroarchive.noirlab.edu/) · [ESA Gaia](https://gea.esac.esa.int/archive/) · [SPHEREx DR1](https://doi.org/10.26131/IRSA678) · [SPHEREx QR3](https://doi.org/10.26131/IRSA662) · [SpeX Prism Library](https://www.cass.ucsd.edu/~ajb/browndwarfs/spexprism/) · [Burgasser et al. 2025](https://doi.org/10.3847/1538-4357/adb39f)
+
+SPHEREx is a NASA-funded mission of JPL and Caltech. IRSA distributes its image products. Cite the original surveys and spectral libraries when reusing these comparisons. OpenAI Codex assisted with archive searches, analysis, code and writing.

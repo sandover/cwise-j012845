@@ -1,0 +1,4 @@
+# Tested with Python 3.13. The basic verify.py check needs only Python.
+numpy>=2.0
+astropy>=7.0
+matplotlib>=3.9

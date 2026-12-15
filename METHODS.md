@@ -6,18 +6,13 @@ We averaged each reference spectrum in flux per unit frequency over each channel
 
 ## Refit from extracted fluxes
 
-Install NumPy and Matplotlib. Obtain mdwarfstd.zip, ldwarfstd.zip, tdwarfstd.zip, ldwarf.zip, tdwarf.zip and subdwarf.zip from the [SpeX Prism Library](https://cass.ucsd.edu/~ajb/browndwarfs/spexprism/spectra/) in one folder. Extract dbf13.txt from the [published Figure 13 supplement](https://content.cld.iop.org/journals/0004-637X/982/2/79/revision2/apjadb39ff13.tar.gz). Run the integrity check before regenerating files. Results may vary slightly by software version. The following commands start with extracted photometry. The repository does not include the original detector images or a pixel extraction pipeline.
+The [image index](data/images.csv) links each flux by filename to a public IRSA Level 2 product. It includes 247 DR1 and 148 QR3 images. The earlier and additional extraction samples have 245 and 150 fluxes, respectively. These groupings differ from the release names. Their union covers 207 distinct observation IDs. The samples share 67 IDs across different detectors. In the wavelength-selected set, all 123 observation IDs and all 123 timestamps are distinct. Correlated calibration and background errors remain possible.
 
-```sh
-python3 verify.py
-python3 challenge.py /path/to/library data/measurements.csv.gz
-python3 metal.py /path/to/dbf13.txt
-python3 plot.py
-```
+The [spectral replay](REPLAY.md) gives download commands and checksums for six SpeX archives and a published comparison table. The wider library includes repeated spectra and aliases. Counts describe file entries, and multiple entries can represent one object. The fit uses approximate passbands. The same 25 standards enter the full fit and withheld-season predictions. Each prediction selects the template within each family and estimates its amplitude using only the other two seasons.
 
 ## Distance checks
 
-[Observing dates](data/dates.csv) include one combined September 2013 camera-test night and a 2009 VISTA position. [Position fits](data/fits.json) include camera, filter and atmospheric terms. [Direct pixel fits](data/pixels.json) use only calibrated DECam images, with positive flux per frame and a plane for sky background. The 19 qualified images pass a signal-to-noise threshold of four at both predicted and fitted centers. The 30-image set also includes weak frames. The two methods have different noise assumptions.
+The [astrometry replay](astrometry/README.md) includes all measured positions, errors, archive identifiers and model assumptions. [Observing dates](data/dates.csv) include one combined September 2013 camera-test night and a 2009 VISTA position. [Position fits](data/fits.json) include camera, filter and atmospheric terms. [Direct pixel fits](data/pixels.json) use only calibrated DECam images, with positive flux per frame and a plane for sky background. The 19 qualified images pass a signal-to-noise threshold of four at both predicted and fitted centers. The 30-image set also includes weak frames. The two methods have different noise assumptions.
 
 The [comparison table](data/analogs.csv) uses [UltracoolSheet](https://zenodo.org/records/15802304). Select infrared types 23–25 inclusive for T3–T5. The catalog sample excludes flagged multiples and requires fractional parallax errors below 10% and J and W2 errors below 0.18 mag. The geometric mean of the two photometric distances assumes comparable luminosity. The [velocity grid](data/speeds.csv) refits motion at each trial distance and projects the [Bensby et al. velocity model](https://www.aanda.org/articles/aa/pdf/2005/13/aa0332-04.pdf#page=17) onto the sky. Stellar population weights are illustrative. We lack a radial velocity and a secure population assignment.
 

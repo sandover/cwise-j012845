@@ -115,8 +115,11 @@ def main():
     assert len(cuts) == 2
     mid_t = {key: value for key, value in specs.items() if 3 <= float(key[2].split("T")[1]) <= 6}
     results = {
-        "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
-                   for p in (source, PREVIOUS, ADDITIONAL)},
+        "sha256": {
+            name: hashlib.sha256(path.read_bytes()).hexdigest()
+            for name, path in (("dbf13.txt", source), (PREVIOUS.name, PREVIOUS),
+                               (ADDITIONAL.name, ADDITIONAL))
+        },
         "season_mjd_cuts": cuts.tolist(),
         "all_t": compare(specs, measurement, cuts),
         "mid_t": compare(mid_t, measurement, cuts),
