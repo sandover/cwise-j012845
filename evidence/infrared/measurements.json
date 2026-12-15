@@ -1,0 +1,1151 @@
+{
+  "atlas": [
+    {
+      "obs_id": "allsky_000930s_s095_0127",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/000930s/s095/image/ki0950127.fits.gz",
+      "sha256": "7d6b7715855d00c9dc365fe69bb3fe5525c9689c4c80eb235df2c0ed2544d42e",
+      "utc": "2000-09-30T07:07:27.360",
+      "mjd": 51817.29684444444,
+      "band": "K",
+      "position_deg": [
+        [
+          22.186003721002567,
+          -45.09693786132934
+        ],
+        [
+          22.186040111013845,
+          -45.09693539427612
+        ]
+      ],
+      "pixels": [
+        [
+          64.19194625837576,
+          771.830879591811
+        ],
+        [
+          64.0994625123962,
+          771.8396897884816
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        1.8014986014660503,
+        1.493459442515432
+      ],
+      "noise_dn": 21.520431046097368,
+      "local_apertures": 195,
+      "snr": [
+        0.083711083556235,
+        0.06939728295016023
+      ],
+      "flux5_dn": 107.60215523048684,
+      "magzp": 19.963,
+      "limit_mag_vega": 14.827756587792717,
+      "local_aperture_percentile": [
+        0.5282051282051282,
+        0.5282051282051282
+      ]
+    },
+    {
+      "obs_id": "allsky_000930s_s095_0127",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/000930s/s095/image/hi0950127.fits.gz",
+      "sha256": "a32a755cbc43b1d4b29795f07826f2466dd7c5ee8b36d69fec2815ed1053f579",
+      "utc": "2000-09-30T07:07:27.360",
+      "mjd": 51817.29684444444,
+      "band": "H",
+      "position_deg": [
+        [
+          22.186003721002567,
+          -45.09693786132934
+        ],
+        [
+          22.186040111013845,
+          -45.09693539427612
+        ]
+      ],
+      "pixels": [
+        [
+          64.19194625837576,
+          771.830879591811
+        ],
+        [
+          64.0994625123962,
+          771.8396897884816
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        9.389032528724199,
+        10.403463575575087
+      ],
+      "noise_dn": 19.630450610408072,
+      "local_apertures": 212,
+      "snr": [
+        0.47828920054163865,
+        0.5299656020152266
+      ],
+      "flux5_dn": 98.15225305204036,
+      "magzp": 20.4818,
+      "limit_mag_vega": 15.44635833038567,
+      "local_aperture_percentile": [
+        0.6698113207547169,
+        0.6839622641509434
+      ]
+    },
+    {
+      "obs_id": "allsky_000930s_s095_0127",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/000930s/s095/image/ji0950127.fits.gz",
+      "sha256": "e499afc5a60592748bfc8ce98e83d945e7e55e2905767bd2959973b660dd148b",
+      "utc": "2000-09-30T07:07:27.360",
+      "mjd": 51817.29684444444,
+      "band": "J",
+      "position_deg": [
+        [
+          22.186003721002567,
+          -45.09693786132934
+        ],
+        [
+          22.186040111013845,
+          -45.09693539427612
+        ]
+      ],
+      "pixels": [
+        [
+          64.19194625837576,
+          771.830879591811
+        ],
+        [
+          64.0994625123962,
+          771.8396897884816
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        9.621798856758778,
+        9.745104471842447
+      ],
+      "noise_dn": 14.322640886546944,
+      "local_apertures": 195,
+      "snr": [
+        0.6717894369463944,
+        0.6803985765638995
+      ],
+      "flux5_dn": 71.61320443273472,
+      "magzp": 20.9843,
+      "limit_mag_vega": 16.29112624503798,
+      "local_aperture_percentile": [
+        0.7282051282051282,
+        0.7333333333333333
+      ]
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0150",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/ki0350150.fits.gz",
+      "sha256": "d3620bd1844c77e145cc384f767706f7b37c6fbdd2a8189c5f62c457b37d3ee1",
+      "utc": "1999-10-10T05:07:29.610",
+      "mjd": 51461.21353715278,
+      "band": "K",
+      "position_deg": [
+        [
+          22.18584153193556,
+          -45.09695949674395
+        ],
+        [
+          22.18587219499287,
+          -45.096958548485084
+        ]
+      ],
+      "pixels": [
+        [
+          481.3889039171223,
+          968.4352819250383
+        ],
+        [
+          481.3109851353702,
+          968.4387941500381
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        29.955684332200036,
+        29.53811683183835
+      ],
+      "noise_dn": 24.151376749900535,
+      "local_apertures": 111,
+      "snr": [
+        1.2403302984507252,
+        1.2230407043755798
+      ],
+      "flux5_dn": 120.75688374950268,
+      "magzp": 19.9494,
+      "limit_mag_vega": 14.688929270476665,
+      "local_aperture_percentile": [
+        0.8378378378378378,
+        0.8288288288288288
+      ]
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0150",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/ji0350150.fits.gz",
+      "sha256": "6cbd9428921d2328320e621f9e35dd0f6cc5c27af852fb00e143f0aa4d7e728b",
+      "utc": "1999-10-10T05:07:29.610",
+      "mjd": 51461.21353715278,
+      "band": "J",
+      "position_deg": [
+        [
+          22.18584153193556,
+          -45.09695949674395
+        ],
+        [
+          22.18587219499287,
+          -45.096958548485084
+        ]
+      ],
+      "pixels": [
+        [
+          481.3889039171223,
+          968.4352819250383
+        ],
+        [
+          481.3109851353702,
+          968.4387941500381
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        7.113428940007715,
+        7.129902686601804
+      ],
+      "noise_dn": 11.245837337691697,
+      "local_apertures": 111,
+      "snr": [
+        0.6325388431652175,
+        0.6340037182207081
+      ],
+      "flux5_dn": 56.22918668845848,
+      "magzp": 20.9258,
+      "limit_mag_vega": 16.49520450866651,
+      "local_aperture_percentile": [
+        0.7207207207207207,
+        0.7207207207207207
+      ]
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0150",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/hi0350150.fits.gz",
+      "sha256": "dcdd714956ce6beeddbc7d179d18d4c7c0b07974b8851f8386231a22976aa3d9",
+      "utc": "1999-10-10T05:07:29.610",
+      "mjd": 51461.21353715278,
+      "band": "H",
+      "position_deg": [
+        [
+          22.18584153193556,
+          -45.09695949674395
+        ],
+        [
+          22.18587219499287,
+          -45.096958548485084
+        ]
+      ],
+      "pixels": [
+        [
+          481.3889039171223,
+          968.4352819250383
+        ],
+        [
+          481.3109851353702,
+          968.4387941500381
+        ]
+      ],
+      "used": true,
+      "flux_dn": [
+        -31.854560381100505,
+        -32.59705117308063
+      ],
+      "noise_dn": 19.513722745090064,
+      "local_apertures": 111,
+      "snr": [
+        -1.632418416373963,
+        -1.670468090527858
+      ],
+      "flux5_dn": 97.56861372545032,
+      "magzp": 20.4651,
+      "limit_mag_vega": 15.436133676996711,
+      "local_aperture_percentile": [
+        0.07207207207207207,
+        0.06306306306306306
+      ]
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0139",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/ji0350139.fits.gz",
+      "sha256": "ed270aa6f5c2979b467f654441fd0cb91794ea4bc9873c437087ea9838f41e4c",
+      "utc": "1999-10-10T05:07:13.230",
+      "mjd": 51461.21334756944,
+      "band": "J",
+      "position_deg": [
+        [
+          22.185841531867467,
+          -45.09695949675118
+        ],
+        [
+          22.18587219505565,
+          -45.096958548461686
+        ]
+      ],
+      "pixels": [
+        [
+          481.3888956971565,
+          -1.563243023156133
+        ],
+        [
+          481.3109765829643,
+          -1.559731090825835
+        ]
+      ],
+      "used": false,
+      "reason": "Aperture or background annulus crosses the image edge."
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0139",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/ki0350139.fits.gz",
+      "sha256": "c1804441035f84ddfbb1d51cb685951165525bbe853f50aa9ca70bd6a6777d8c",
+      "utc": "1999-10-10T05:07:13.230",
+      "mjd": 51461.21334756944,
+      "band": "K",
+      "position_deg": [
+        [
+          22.185841531867467,
+          -45.09695949675118
+        ],
+        [
+          22.18587219505565,
+          -45.096958548461686
+        ]
+      ],
+      "pixels": [
+        [
+          481.3888956971565,
+          -1.563243023156133
+        ],
+        [
+          481.3109765829643,
+          -1.559731090825835
+        ]
+      ],
+      "used": false,
+      "reason": "Aperture or background annulus crosses the image edge."
+    },
+    {
+      "obs_id": "allsky_991010s_s035_0139",
+      "image_url": "https://irsa.ipac.caltech.edu/ibe/data/twomass/allsky/allsky/991010s/s035/image/hi0350139.fits.gz",
+      "sha256": "b456abe7b526dcb188dbc9e9af0fcee135422976001aa8cebe742db69ef5f018",
+      "utc": "1999-10-10T05:07:13.230",
+      "mjd": 51461.21334756944,
+      "band": "H",
+      "position_deg": [
+        [
+          22.185841531867467,
+          -45.09695949675118
+        ],
+        [
+          22.18587219505565,
+          -45.096958548461686
+        ]
+      ],
+      "pixels": [
+        [
+          481.3888956971565,
+          -1.563243023156133
+        ],
+        [
+          481.3109765829643,
+          -1.559731090825835
+        ]
+      ],
+      "used": false,
+      "reason": "Aperture or background annulus crosses the image edge."
+    }
+  ],
+  "atlas_combined": {
+    "J": {
+      "snr": [
+        0.9156871924700029,
+        0.9223082122848897
+      ],
+      "limit_mag_vega": 16.77898672179239
+    },
+    "H": {
+      "snr": [
+        -0.8090560728926848,
+        -0.7991218907824041
+      ],
+      "limit_mag_vega": 15.817557569954342
+    },
+    "K": {
+      "snr": [
+        0.882226234722074,
+        0.8600587377107654
+      ],
+      "limit_mag_vega": 15.139056161475095
+    }
+  },
+  "eso_2011": [
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:15.527",
+      "obs_id": "601440",
+      "mjd": 55861.29337958,
+      "signed_distance_to_footprint_arcsec": [
+        -392.48890500100646,
+        -392.4751716420079
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:43.640",
+      "obs_id": "601440",
+      "mjd": 55861.28726619,
+      "signed_distance_to_footprint_arcsec": [
+        -404.45037782618573,
+        -404.4366444751136
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:47.417",
+      "obs_id": "601440",
+      "mjd": 55861.30067103,
+      "signed_distance_to_footprint_arcsec": [
+        -392.77159038994506,
+        -392.75785250340556
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:13.293",
+      "obs_id": "601440",
+      "mjd": 55861.30281272,
+      "signed_distance_to_footprint_arcsec": [
+        -1065.0008921201743,
+        -1064.9871197488453
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:23.610",
+      "obs_id": "601440",
+      "mjd": 55861.29195604,
+      "signed_distance_to_footprint_arcsec": [
+        -405.51938498906685,
+        -405.5055753313153
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:50.300",
+      "obs_id": "601440",
+      "mjd": 55861.28726619,
+      "signed_distance_to_footprint_arcsec": [
+        -404.45037782618573,
+        -404.4366444751136
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:53.860",
+      "obs_id": "601440",
+      "mjd": 55861.29077307,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9271332632438,
+        -1064.9133472323963
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:54.297",
+      "obs_id": "601440",
+      "mjd": 55861.28602788,
+      "signed_distance_to_footprint_arcsec": [
+        -1062.7997622669018,
+        -1062.7860288185434
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:51:21.770",
+      "obs_id": "601440",
+      "mjd": 55861.29811203,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.7662733675618,
+        -1064.7524852838965
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:53:25.420",
+      "obs_id": "601440",
+      "mjd": 55861.30489464,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9392377747295,
+        -1064.9254488516756
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:54:08.037",
+      "obs_id": "601440",
+      "mjd": 55861.30281272,
+      "signed_distance_to_footprint_arcsec": [
+        -1065.0008921201743,
+        -1064.9871197488453
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:54:22.963",
+      "obs_id": "601440",
+      "mjd": 55861.28957064,
+      "signed_distance_to_footprint_arcsec": [
+        -405.16432762982816,
+        -405.1505512306225
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:06.213",
+      "obs_id": "601440",
+      "mjd": 55861.30596597,
+      "signed_distance_to_footprint_arcsec": [
+        -405.4680294388362,
+        -405.45421934970364
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:13.153",
+      "obs_id": "601440",
+      "mjd": 55861.28839581,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9008867095883,
+        -1064.8871169984202
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:35.500",
+      "obs_id": "601440",
+      "mjd": 55861.29811203,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.7662733675618,
+        -1064.7524852838965
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:59.890",
+      "obs_id": "601440",
+      "mjd": 55861.29337958,
+      "signed_distance_to_footprint_arcsec": [
+        -1063.11512729798,
+        -1063.1013944949168
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:11.013",
+      "obs_id": "601440",
+      "mjd": 55861.2945971,
+      "signed_distance_to_footprint_arcsec": [
+        -404.26500675222917,
+        -404.2512723236336
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:11.503",
+      "obs_id": "601440",
+      "mjd": 55861.29926853,
+      "signed_distance_to_footprint_arcsec": [
+        -405.30740324307095,
+        -405.2935968375638
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:17.460",
+      "obs_id": "601440",
+      "mjd": 55861.29337958,
+      "signed_distance_to_footprint_arcsec": [
+        -1063.11512729798,
+        -1063.1013944949168
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:21.843",
+      "obs_id": "601440",
+      "mjd": 55861.28602788,
+      "signed_distance_to_footprint_arcsec": [
+        -1062.7997622669018,
+        -1062.7860288185434
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:27.317",
+      "obs_id": "601440",
+      "mjd": 55861.28602788,
+      "signed_distance_to_footprint_arcsec": [
+        -392.61964995307244,
+        -392.6059132237817
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:45.577",
+      "obs_id": "601440",
+      "mjd": 55861.28839581,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9008867095883,
+        -1064.8871169984202
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:22.660",
+      "obs_id": "601440",
+      "mjd": 55861.30596597,
+      "signed_distance_to_footprint_arcsec": [
+        -405.4680294388362,
+        -405.45421934970364
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:36.140",
+      "obs_id": "601440",
+      "mjd": 55861.30489464,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9392377747295,
+        -1064.9254488516756
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:50.077",
+      "obs_id": "601440",
+      "mjd": 55861.29926853,
+      "signed_distance_to_footprint_arcsec": [
+        -405.30740324307095,
+        -405.2935968375638
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:39.983",
+      "obs_id": "601440",
+      "mjd": 55861.3038514,
+      "signed_distance_to_footprint_arcsec": [
+        -405.01614646800647,
+        -405.00237086652334
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:51.523",
+      "obs_id": "601440",
+      "mjd": 55861.2945971,
+      "signed_distance_to_footprint_arcsec": [
+        -404.26500675222917,
+        -404.2512723236336
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:59.213",
+      "obs_id": "601440",
+      "mjd": 55861.29077307,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.9271332632438,
+        -1064.9133472323963
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:09.373",
+      "obs_id": "601440",
+      "mjd": 55861.30067103,
+      "signed_distance_to_footprint_arcsec": [
+        -392.77159038994506,
+        -392.75785250340556
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:23.343",
+      "obs_id": "601440",
+      "mjd": 55861.28957064,
+      "signed_distance_to_footprint_arcsec": [
+        -405.16432762982816,
+        -405.1505512306225
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:36.083",
+      "obs_id": "601440",
+      "mjd": 55861.29693297,
+      "signed_distance_to_footprint_arcsec": [
+        -404.9713714523626,
+        -404.9575952774203
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:53.593",
+      "obs_id": "601440",
+      "mjd": 55861.30174998,
+      "signed_distance_to_footprint_arcsec": [
+        -404.59436189785856,
+        -404.5806264144081
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:00:29.703",
+      "obs_id": "601440",
+      "mjd": 55861.29693297,
+      "signed_distance_to_footprint_arcsec": [
+        -404.9713714523626,
+        -404.9575952774203
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:00.267",
+      "obs_id": "601440",
+      "mjd": 55861.30067103,
+      "signed_distance_to_footprint_arcsec": [
+        -1063.4247026760122,
+        -1063.4109686543754
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:11.023",
+      "obs_id": "601440",
+      "mjd": 55861.28602788,
+      "signed_distance_to_footprint_arcsec": [
+        -392.61964995307244,
+        -392.6059132237817
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:13.733",
+      "obs_id": "601440",
+      "mjd": 55861.3038514,
+      "signed_distance_to_footprint_arcsec": [
+        -405.01614646800647,
+        -405.00237086652334
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:15.780",
+      "obs_id": "601440",
+      "mjd": 55861.29195604,
+      "signed_distance_to_footprint_arcsec": [
+        -405.51938498906685,
+        -405.5055753313153
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:17.053",
+      "obs_id": "601440",
+      "mjd": 55861.2957252,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.746137769087,
+        -1064.732366999171
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:36.840",
+      "obs_id": "601440",
+      "mjd": 55861.30174998,
+      "signed_distance_to_footprint_arcsec": [
+        -404.59436189785856,
+        -404.5806264144081
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:38.660",
+      "obs_id": "601440",
+      "mjd": 55861.30067103,
+      "signed_distance_to_footprint_arcsec": [
+        -1063.4247026760122,
+        -1063.4109686543754
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:02:03.420",
+      "obs_id": "601440",
+      "mjd": 55861.29337958,
+      "signed_distance_to_footprint_arcsec": [
+        -392.48890500100646,
+        -392.4751716420079
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:02:09.990",
+      "obs_id": "601440",
+      "mjd": 55861.2957252,
+      "signed_distance_to_footprint_arcsec": [
+        -1064.746137769087,
+        -1064.732366999171
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:13.903",
+      "obs_id": "601443",
+      "mjd": 55861.30858892,
+      "signed_distance_to_footprint_arcsec": [
+        -1110.2564526452136,
+        -1110.224875303682
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:19.530",
+      "obs_id": "601443",
+      "mjd": 55861.32584912,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.3888915161883,
+        -1997.3574570429503
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:49:35.450",
+      "obs_id": "601443",
+      "mjd": 55861.32375407,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.7786016553018,
+        -1723.7476992135153
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:03.297",
+      "obs_id": "601443",
+      "mjd": 55861.3120066,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.306695654631,
+        -1997.2752417326994
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:16.353",
+      "obs_id": "601443",
+      "mjd": 55861.32687139,
+      "signed_distance_to_footprint_arcsec": [
+        -1741.9626901366887,
+        -1741.9317543822583
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:50:23.997",
+      "obs_id": "601443",
+      "mjd": 55861.31452057,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.1816742933026,
+        -1477.1519881379345
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:51:21.903",
+      "obs_id": "601443",
+      "mjd": 55861.30972091,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.6965776504949,
+        -1723.665656811692
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:51:58.160",
+      "obs_id": "601443",
+      "mjd": 55861.31918141,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.1830280390973,
+        -1997.1515838106725
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:52:14.510",
+      "obs_id": "601443",
+      "mjd": 55861.32271818,
+      "signed_distance_to_footprint_arcsec": [
+        -1110.1562627336139,
+        -1110.1247076836933
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:52:28.123",
+      "obs_id": "601443",
+      "mjd": 55861.32375407,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.7786016553018,
+        -1723.7476992135153
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:53:12.440",
+      "obs_id": "601443",
+      "mjd": 55861.31452057,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.855514688602,
+        -1096.8239602032102
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:54:05.913",
+      "obs_id": "601443",
+      "mjd": 55861.3157403,
+      "signed_distance_to_footprint_arcsec": [
+        -1109.8858367324622,
+        -1109.8542710996928
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:54:24.850",
+      "obs_id": "601443",
+      "mjd": 55861.3120066,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.306695654631,
+        -1997.2752417326994
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:02.800",
+      "obs_id": "601443",
+      "mjd": 55861.32480346,
+      "signed_distance_to_footprint_arcsec": [
+        -1422.9735160180878,
+        -1422.9422687954932
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:04.713",
+      "obs_id": "601443",
+      "mjd": 55861.31452057,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.855514688602,
+        -1096.8239602032102
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:55:06.973",
+      "obs_id": "601443",
+      "mjd": 55861.30745038,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.0415618669672,
+        -1477.0118638881952
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:16.387",
+      "obs_id": "601443",
+      "mjd": 55861.31804414,
+      "signed_distance_to_footprint_arcsec": [
+        -1422.726649409115,
+        -1422.6953906281653
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:56:44.043",
+      "obs_id": "601443",
+      "mjd": 55861.32480346,
+      "signed_distance_to_footprint_arcsec": [
+        -1422.9735160180878,
+        -1422.9422687954932
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:06.353",
+      "obs_id": "601443",
+      "mjd": 55861.30745038,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.8150833829,
+        -1096.7835172621542
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:16.500",
+      "obs_id": "601443",
+      "mjd": 55861.30745038,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.0415618669672,
+        -1477.0118638881952
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:38.033",
+      "obs_id": "601443",
+      "mjd": 55861.3203156,
+      "signed_distance_to_footprint_arcsec": [
+        -1741.8027141628017,
+        -1741.7717685177984
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:41.973",
+      "obs_id": "601443",
+      "mjd": 55861.32167108,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.7044110151646,
+        -1096.6728679664461
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:57:46.070",
+      "obs_id": "601443",
+      "mjd": 55861.313166,
+      "signed_distance_to_footprint_arcsec": [
+        -1742.3162445726953,
+        -1742.2852855892547
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:19.440",
+      "obs_id": "601443",
+      "mjd": 55861.32167108,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.7044110151646,
+        -1096.6728679664461
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:20.453",
+      "obs_id": "601443",
+      "mjd": 55861.32271818,
+      "signed_distance_to_footprint_arcsec": [
+        -1110.1562627336139,
+        -1110.1247076836933
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:32.107",
+      "obs_id": "601443",
+      "mjd": 55861.3157403,
+      "signed_distance_to_footprint_arcsec": [
+        -1109.8858367324622,
+        -1109.8542710996928
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:47.977",
+      "obs_id": "601443",
+      "mjd": 55861.31686696,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.2728064594078,
+        -1723.2418955355606
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:53.143",
+      "obs_id": "601443",
+      "mjd": 55861.31686696,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.2728064594078,
+        -1723.2418955355606
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:58:55.430",
+      "obs_id": "601443",
+      "mjd": 55861.32687139,
+      "signed_distance_to_footprint_arcsec": [
+        -1741.9626901366887,
+        -1741.9317543822583
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:08.550",
+      "obs_id": "601443",
+      "mjd": 55861.3203156,
+      "signed_distance_to_footprint_arcsec": [
+        -1741.8027141628017,
+        -1741.7717685177984
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:36.530",
+      "obs_id": "601443",
+      "mjd": 55861.31804414,
+      "signed_distance_to_footprint_arcsec": [
+        -1422.726649409115,
+        -1422.6953906281653
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:43.403",
+      "obs_id": "601443",
+      "mjd": 55861.31918141,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.1830280390973,
+        -1997.1515838106725
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T14:59:50.897",
+      "obs_id": "601443",
+      "mjd": 55861.313166,
+      "signed_distance_to_footprint_arcsec": [
+        -1742.3162445726953,
+        -1742.2852855892547
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:00:31.887",
+      "obs_id": "601443",
+      "mjd": 55861.32584912,
+      "signed_distance_to_footprint_arcsec": [
+        -1997.3888915161883,
+        -1997.3574570429503
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:00:34.403",
+      "obs_id": "601443",
+      "mjd": 55861.31086737,
+      "signed_distance_to_footprint_arcsec": [
+        -1423.2111343612598,
+        -1423.1798635657888
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:00:46.303",
+      "obs_id": "601443",
+      "mjd": 55861.30858892,
+      "signed_distance_to_footprint_arcsec": [
+        -1110.2564526452136,
+        -1110.224875303682
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:07.123",
+      "obs_id": "601443",
+      "mjd": 55861.31452057,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.1816742933026,
+        -1477.1519881379345
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:18.687",
+      "obs_id": "601443",
+      "mjd": 55861.32167108,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.6138529265174,
+        -1477.5841733397585
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:31.553",
+      "obs_id": "601443",
+      "mjd": 55861.30745038,
+      "signed_distance_to_footprint_arcsec": [
+        -1096.8150833829,
+        -1096.7835172621542
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:34.453",
+      "obs_id": "601443",
+      "mjd": 55861.31086737,
+      "signed_distance_to_footprint_arcsec": [
+        -1423.2111343612598,
+        -1423.1798635657888
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:38.720",
+      "obs_id": "601443",
+      "mjd": 55861.30972091,
+      "signed_distance_to_footprint_arcsec": [
+        -1723.6965776504949,
+        -1723.665656811692
+      ]
+    },
+    {
+      "eso_id": "ivo://eso.org/ID?ADP.2014-12-22T15:01:57.947",
+      "obs_id": "601443",
+      "mjd": 55861.32167108,
+      "signed_distance_to_footprint_arcsec": [
+        -1477.6138529265174,
+        -1477.5841733397585
+      ]
+    }
+  ]
+}

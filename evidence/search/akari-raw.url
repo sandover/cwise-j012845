@@ -1,0 +1,1 @@
+https://legacy.darts.isas.jaxa.jp/app/query/astroquery/sql.php?sql=SELECT+observation_start_time%2Cobservation_id%2Cobject_ra%2Cobject_dec%2Caot_name%2Caot_param%2Cpublic_date%2Cdata_access_url+FROM+akari_pointed_rawdata_package_info+WHERE+object_ra+BETWEEN+21.90+AND+22.48+AND+object_dec+BETWEEN+-45.30+AND+-44.89

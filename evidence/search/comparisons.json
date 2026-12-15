@@ -1,0 +1,70 @@
+{
+  "checked_positions_deg": [
+    [
+      22.1874922,
+      -45.0967486
+    ],
+    [
+      22.1885805,
+      -45.0967005
+    ],
+    [
+      22.190332274891777,
+      -45.09642449166667
+    ]
+  ],
+  "Casewell companions": {
+    "rows": 10,
+    "input_sha256": "1332c5f5f7065a770e6aeb26efc1af1e6644f2cc5ec06a89ff57053c92de9ac9",
+    "nearest": [
+      {
+        "name": "CWISE J003949.84-491424.0",
+        "separation_arcsec": 33388.77
+      },
+      {
+        "name": "CWISE J003949.84-491424.0",
+        "separation_arcsec": 33391.23
+      },
+      {
+        "name": "CWISE J003949.84-491424.0",
+        "separation_arcsec": 33395.56
+      }
+    ]
+  },
+  "Honaker spectroscopy": {
+    "rows": 200,
+    "input_sha256": "d4db774c340bebff6d328e5b81776274b9b8e0d2e47ae6d3d6c88a8aaa5dc501",
+    "nearest": [
+      {
+        "name": "CWISE_J011552.59-454814.1",
+        "separation_arcsec": 8516.56
+      },
+      {
+        "name": "CWISE_J011552.59-454814.1",
+        "separation_arcsec": 8519.24
+      },
+      {
+        "name": "CWISE_J011552.59-454814.1",
+        "separation_arcsec": 8523.77
+      }
+    ]
+  },
+  "SPIFF autotypes": {
+    "rows": 16917,
+    "input_sha256": "bcb004f128ae9faf03d2f03a1bea0f82c89b1cb030741d8146c3db274ed73471",
+    "nearest": [
+      {
+        "name": "2MASS J01323709-4437366",
+        "separation_arcsec": 2991.8
+      },
+      {
+        "name": "2MASS J01323709-4437366",
+        "separation_arcsec": 2989.41
+      },
+      {
+        "name": "2MASS J01323709-4437366",
+        "separation_arcsec": 2985.17
+      }
+    ]
+  }
+}

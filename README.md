@@ -2,7 +2,7 @@
 
 **A candidate mid-T dwarf moving 0.43 arcseconds per year.** The source is already in CatWISE2020. Its near-infrared spectrum most closely matches a T4 standard. A T template predicted all three withheld observing seasons better than the M and L alternatives tested. The distance remains uncertain.
 
-[Check the spectrum](REPLAY.md) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
+[Challenge the classification and replay image fits](evidence/README.md) · [Check the spectrum](REPLAY.md) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
 
 ![SPHEREx fluxes with L and T templates and scores for three held-out seasons](spectrum.png)
 
@@ -25,7 +25,7 @@ python3 -m venv .venv
 .venv/bin/python -I astrometry/check.py
 ```
 
-The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. Image extraction, localization, direct pixel fits and artificial-source trials are documented results. The raw image reductions are outside this release.
+The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The DECam pixel fits, localization and artificial-source tests remain saved results.
 
 ## Sources and credit
 
