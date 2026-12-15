@@ -14,6 +14,14 @@ For each position I fit M, L and T dwarf standards to two SPHEREx seasons, choos
 
 At the two east and west positions 6″ away and at all eight more distant positions on a 24″ grid, the T family failed to win at least one season. Nearby positions share pixels and may include real flux from the source. [All positions and simulations](controls.json)
 
+### Does a second source improve the pixel fit?
+
+**No tested second source improves prediction in every season.** I fit the moving T spectrum together with a second point source 6″ north, south, east or west in the same 123 detector images. The second source follows the same motion and has either the T shape or constant flux density across wavelength. Its strength and the target strength must be nonnegative. I project out the local background and catalog neighbors for each image.
+
+The 6″ north signal in the single-position comparison disappears in the joint fit. Both northern amplitudes reach zero. The largest full-sample improvement in weighted squared error is 3.58 for a southern T component at about 11% of the target scale. Its improvements when fitting scales on two seasons and testing the third are +2.11, +0.55 and −0.85. The template shape was selected using the full sample. These checks probe leakage into nearby measurements. They cannot rule out a closer companion, an unmodeled stationary source or a different spectral shape. [Two-source fits](spx/blend.json)
+
+The [pixel localization replay](spx/locate.json) peaks at the predicted position for all seasons combined. It reproduces every peak location in the [earlier calculation](../data/locate.json) for both the constant and T shapes. Individual score differences are below 0.001. The first season alone favors a point one arcsecond south for the T shape.
+
 ## How often do the fitted alternatives fool this test?
 
 I simulated 5,000 spectra per row at the actual channel wavelengths and uncertainties. Each trial repeated template selection and scaling within the training seasons. The first noise model adds independent Gaussian noise with each measurement's quoted standard error. The second also adds one shared Gaussian deviate per season, scaled by the same channel errors. The latter deliberately stresses the fit. The two counts in each cell give trials winning all three seasons and trials also reaching the observed total margin of 39.19.
@@ -42,6 +50,12 @@ Comparing 2010–2016 with 2020–2024, none of 500 nearby translations beats th
 - **Earlier infrared light.** Two December 12, 2009 [VISTA](infrared/vista-ks-first.json) [exposures](infrared/vista-ks.json) recover faint Ks light within 0.24″ of the J position. They share a night. The [2MASS J limit](infrared/measurements.json) of 16.78 magnitudes is too shallow to test the VISTA brightness of 18.63.
 - **Prior classification.** [Position checks](search/prior.json) cover UltracoolSheet and the [Backyard Worlds table](https://content.cld.iop.org/journals/1538-3881/171/6/341/revision2/ajae5b60t1_mrt.txt). The [additional comparisons](search/comparisons.json) include [Casewell](https://arxiv.org/abs/2612.00379), [Honaker](https://github.com/easton-honaker/HONA26_BYW) and [SPIFF QR2](https://zenodo.org/records/19051216). None identified an earlier classification through December 14, 2026. [Inventory](infrared/inventory.json) and [additional archive checks](search/checks.json) document coverage limits. Gemini, legacy IRTF, raw Subaru and unlisted spectra remain possible sources. A deeper independent spectrum and additional same-camera astrometry are especially useful.
 
+## Prior identity and spectroscopy · December 15, 2026
+
+I centered the [new cone queries](search/refresh/query.py) at the [December 19 forecast](../data/forecast.csv), RA 22.190319505°, Dec −45.096359591°. The [SIMBAD response](search/refresh/simbad.csv) contained zero rows within 30″. VizieR returned [AllWISE J012845.06−450548.1](search/refresh/II-328.tsv) 6.585″ away within the 20″ search. Motion over the intervening years explains why the earlier position is offset. An additional AllWISE source lies 12.916″ from the forecast. The CatWISE, DES, VHS and Gaia queries on this mirror returned only metadata. Because known records were missing, these checks cannot exclude prior reports.
+
+The [ESO ObsCore search](search/refresh/eso.py) found [no reduced spectrum or cube](search/refresh/eso.csv) with a center within a 2′ square around the forecast. Off-center coverage remains possible. The legacy IRTF search host failed to resolve. The prior Gemini query required login. No independent spectrum emerged from these checks.
+
 ## Replay
 
 Install the [requirements](../requirements.txt). For the spectral extraction, save the 409 [IRSA cutouts](spx/cutouts.csv) under the filenames in the table in a separate directory. Check their SHA-256 values. The URLs request 0.028° cutouts centered on the optical prediction. Each fit uses the detector response and noise map stored in the FITS file. A [CatWISE2020 neighborhood](spx/neighbors.csv) supplies nearby sources with W2 signal-to-noise at least four and magnitude at most 18. Adopt zero motion for neighbors below four times the quoted motion uncertainty. [Extraction](spx/extract.py) recomputes the central and offset measurements and checks wavelengths, fluxes and errors against both compressed flux tables. Fourteen files contribute offset fits only, leaving 395 central fluxes. Use `--subset` for partial coverage.
@@ -54,6 +68,7 @@ Use a disposable copy because the fit scripts rewrite outputs. The spectral cont
 
 ```sh
 python -I evidence/controls.py references data/measurements.csv.gz
+python evidence/spx/locate.py references data/measurements.csv.gz /absolute/path/to/cutouts
 (cd evidence/binaries && python pairs.py /absolute/path/to/Main.csv)
 ```
 

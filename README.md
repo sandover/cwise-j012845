@@ -25,7 +25,7 @@ python3 -m venv .venv
 .venv/bin/python -I astrometry/check.py
 ```
 
-The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The DECam pixel fits, localization and artificial-source tests remain saved results.
+The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The [two-source test](evidence/README.md#does-a-second-source-improve-the-pixel-fit) also replays the SPHEREx localization. DECam pixel fits and artificial-source tests remain saved results.
 
 ## Sources and credit
 
