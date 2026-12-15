@@ -4,6 +4,8 @@ The 21 reduced positions from 20 UTC nights fit a parallax of **83.69 ± 33.56 m
 
 ## Measurements
 
+[Individual image X,Y and reference stars](../evidence/pixels/xy/) are available before combining frames into positions.
+
 [positions.csv](positions.csv) gives the exposure midpoint or combined epoch in UTC and MJD, the archive exposure IDs, detector identifiers, band, two sky offsets, their standard errors and the two dimensionless parallax factors. East is ΔRA cos(Dec) and north is ΔDec, both in milliarcseconds from ICRS (22.1885805°, −45.0967005°).
 
 - The VISTA J position combines pawprints 5440548 and 5440457, respectively `v20091211_00339_st.fit` and `v20091211_00347_st.fit`. The table gives the physical detector numbers. The VSA cutout form indexes their extensions as 14 and 15. The overlapping tile reuses exposures from the same night. [VISTA Science Archive](https://vsa.roe.ac.uk/)

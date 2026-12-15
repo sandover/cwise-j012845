@@ -2,6 +2,8 @@
 
 **The 30 calibrated DECam frames favor about 48 milliarcseconds of annual displacement.** That result depends on how the image profiles and astrometric calibration are modeled. This replay starts from detector images and saved profile widths. It does not infer a precise distance or settle the difference with the 20-night centroid model.
 
+[Detector X,Y, reference stars and WCS headers](xy/) are available for all 36 frames. The pixel coordinates precede local sky registration.
+
 ## DECam
 
 [Detector list and SHA-256 hashes](chips.csv) · [Exposure measurements and calibration](calibration.json) · [Gaia stars](gaia.json) · [Reference fits](../../data/pixels.json)

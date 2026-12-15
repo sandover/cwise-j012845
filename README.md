@@ -2,7 +2,7 @@
 
 **A candidate mid-T dwarf moving 0.43 arcseconds per year.** The source is already in CatWISE2020. Its near-infrared spectrum most closely matches a T4 standard. A T template predicted all three withheld observing seasons better than the M and L alternatives tested. The distance remains uncertain.
 
-[Challenge the classification and replay image fits](evidence/README.md) · [Check the spectrum](REPLAY.md) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
+[Challenge the classification and replay image fits](evidence/README.md) · [Check the spectrum](REPLAY.md) · [Detector X,Y and reference stars](evidence/pixels/xy/) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
 
 ![SPHEREx fluxes with L and T templates and scores for three held-out seasons](spectrum.png)
 

@@ -16,3 +16,4 @@ jobs:
       - run: python -I verify.py
       - run: python -m pip install -r requirements.txt
       - run: python -I astrometry/check.py
+      - run: python -I evidence/pixels/xy/check.py
