@@ -2,7 +2,7 @@
 
 [Measured centers](centroids.csv) · [Image list and archive URLs](frames.csv) · [Gaia reference stars](references.csv) · [WCS headers](wcs/)
 
-These are one-based pixel centers fitted on the images before applying the local sky correction. **The X,Y coordinates have no independent geometric distortion correction.** The WCS headers give a starting point for registration. A more accurate distortion solution and a test of residuals against detector position would be useful.
+These are one-based pixel centers fitted on the images before applying the local sky correction. **The X,Y coordinates have no independent geometric distortion correction.** A [separate correction and test](distortion/) uses the archive WCS to rectify the pixels and checks registration against held-out Gaia stars. Use the original or rectified coordinates for each fit. Applying the WCS again to the rectified pixels would count distortion twice.
 
 ## Which measurements to use
 
