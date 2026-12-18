@@ -1,6 +1,6 @@
 # Measuring the distance to CWISE J012845.26−450548.0
 
-The aim is a repeatable J-band position at opposite phases of Earth's orbit. J is 18.63 Vega in VHS. The [acquisition table](data/forecast.csv) gives three paths for each visit, including annual parallax and fitted proper motion. Each coordinate is a prediction in ICRS axes at the given UTC time. Use sidereal tracking and avoid propagating the motion twice.
+Measure the source in J with the same camera at opposite phases of Earth's orbit. One visit helps locate it. Repeated visits separate steady motion from parallax. J is 18.63 Vega in VHS. The [acquisition table](data/forecast.csv) uses the [original position fit](astrometry/README.md#fit-and-forecast) and gives three paths for each visit, including annual parallax and fitted proper motion. Each coordinate is a prediction in ICRS axes at the given UTC time. Use sidereal tracking and avoid propagating the motion twice.
 
 | Example at Paranal | Fitted RA (degrees) | Fitted Dec (degrees) | Annual factors east, north |
 |---|---:|---:|---:|

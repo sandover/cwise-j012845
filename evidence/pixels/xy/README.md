@@ -1,14 +1,27 @@
 # Detector X,Y for CWISE J012845.26−450548.0
 
-[Measured centers](centroids.csv) · [Image list and archive URLs](frames.csv) · [Gaia reference stars](references.csv) · [WCS headers](wcs/)
+**Start with the 19 Dark Energy Survey images.** The table below links the original measurements, corrected pixels and sky positions for the same target. No image downloads are needed to fit the positions.
 
-These are one-based pixel centers fitted on the images before applying the local sky correction. **The X,Y coordinates have no independent geometric distortion correction.** A [separate correction and test](distortion/) uses the archive WCS to rectify the pixels and checks registration against held-out Gaia stars. Use the original or rectified coordinates for each fit. Applying the WCS again to the rectified pixels would count distortion twice.
+| Task | Files | What to use |
+|---|---|---|
+| Select exposures | [Frame list and archive URLs](frames.csv) | Filter on `program = 2012B-0001` and `target_pass = True` for the 19 images |
+| Fit your own registration | [Original centers](centroids.csv), [Gaia stars](references.csv), [WCS headers](wcs/) | One-based pixel columns `x`, `y`. Each header is named by exposure |
+| Use the archive distortion model | [Rectified centers](distortion/rectified.csv), [registration tests](distortion/) | Fit a local transformation to `x_rect`, `y_rect`. Applying the WCS again would count distortion twice |
+| Start from sky positions | [Original](../../../astrometry/positions.csv), [local Gaia fit](../../../astrometry/corrected_positions.csv) | Both tables use the same epochs, uncertainties and parallax factors |
+| Check the parallax | [Fit description](../../../astrometry/README.md), [script](../../../astrometry/refit.py), [sensitivity tests](../../../astrometry/sensitivity.csv) | Run `python -I astrometry/refit.py` from the root after [setup](../../../REPLAY.md) |
+
+Join measurements to frames by `exposure`. Join the two pixel tables by `exposure` and `source`. The target has source `target`. Read Gaia identifiers as strings to keep every digit.
 
 ## Which measurements to use
 
-Join the tables by exposure and read Gaia source IDs as strings. Start with program 2012B-0001 and target_pass True. The 19 DES images (11 z and 8 Y) span 2013–2018. The median fitted signal-to-noise ratio is 6.4. Test each band separately. The 11 other calibrated DECam images have weak target fits and should be excluded from a detection-only analysis.
+| Images | Count | Contribution to the position fit |
+|---|---:|---|
+| Dark Energy Survey (DES), 2013–2018 | 19 | 11 z and 8 Y positions. Median fitted signal-to-noise ratio 6.4 |
+| DECam camera test on detector N2 | 4 | One combined position on September 19, 2013 |
+| VISTA Hemisphere Survey, J band | 2 | Two camera pointings (pawprints) combined on December 12, 2009 |
+| Other calibrated DECam frames | 11 | Weak target fits. Used only in the [30-image pixel analysis](../README.md) among these distance fits |
 
-Four raw engineering frames on N2 contribute one additional night. Two VISTA Hemisphere Survey J pawprints share one night in December 2009. Altogether 25 target measurements contribute to 20 nights. The 327 reference measurements represent 11 distinct stars. The tables cover the frames selected for astrometry, including the weak frames used for the full calibrated DECam pixel fit.
+The 25 accepted measurements yield **21 positions on 20 nights**. Two DES filters share December 17, 2018. Test each band separately and check the effect of excluding the camera test. The 327 reference measurements come from 11 distinct stars.
 
 ## Reading the coordinates
 

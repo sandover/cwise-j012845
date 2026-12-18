@@ -1,10 +1,12 @@
 # Astrometry of CWISE J012845.26−450548.0
 
-The 21 reduced positions from 20 UTC nights fit a parallax of **83.69 ± 33.56 mas** with calibration allowances and **79.80 ± 38.89 mas** with free calibration terms. The measurements establish motion of approximately 0.42 arcsec per year. The nominal parallax depends on image selection and calibration, so these data leave the distance uncertain.
+**The source moves 0.43 arcseconds per year. Its distance remains uncertain.** The original fit with calibration allowances gives 419.7 mas per year east and 79.2 north, or 427.1 in total. The annual parallax is harder to isolate from calibration errors.
+
+[Detector measurements](../evidence/pixels/xy/) · [Position tables and results](#local-registration-test) · [Forecast](#fit-and-forecast) · [Run the fit](#replay)
 
 ## Local registration test
 
-The parallax depends more on which nights we use than on which reference stars we use. These are alternative reductions of the same data. The original positions remain the basis of the published acquisition forecasts.
+The parallax depends more on which nights we use than on which reference stars we use. These are alternative reductions of the same data. The [original positions](positions.csv) remain the basis of the published acquisition forecasts.
 
 | Positions used | Gaussian calibration (mas) | Free calibration (mas) |
 |---|---:|---:|
@@ -12,6 +14,10 @@ The parallax depends more on which nights we use than on which reference stars w
 | Rectified, local affine fit | 74.43 ± 33.56 | 72.93 ± 38.89 |
 | Rectified, excluding the 2013 camera test | 85.67 ± 35.54 | 86.69 ± 41.51 |
 | Rectified, 19 DES images alone | 85.74 ± 36.85 | 86.69 ± 41.51 |
+
+![Comparison of position fits with two direct pixel fits](parallax.png)
+
+The two diamonds are [direct pixel fits](../evidence/pixels/README.md) to calibrated DECam images. The 30-image fit includes 11 weak frames. The other three points use the Gaussian calibration model.
 
 The original sky reduction already used the image headers. For the [alternative positions](corrected_positions.csv), we start with [rectified pixels](../evidence/pixels/xy/distortion/rectified.csv). We propagate Gaia stars to each exposure and project them onto the same tangent plane as the rectified coordinates. A separate affine fit per image allows translation, rotation, scale and shear. We give the reference stars equal weight and exclude the target. We convert the fitted target position back to the original east and north convention before combining exposures.
 
@@ -25,7 +31,9 @@ From the repository root, run `python -I astrometry/refit.py` to verify both tab
 
 ## Measurements
 
-[Individual image X,Y and reference stars](../evidence/pixels/xy/) are available before combining frames into positions.
+![The source moves east and north between 2009 and 2018](motion.png)
+
+The axes use different scales. The points show the measured offsets before fitting camera and filter terms.
 
 [positions.csv](positions.csv) gives the exposure midpoint or combined epoch in UTC and MJD, the archive exposure IDs, detector identifiers, band, two sky offsets, their standard errors and the two dimensionless parallax factors. East is ΔRA cos(Dec) and north is ΔDec, both in milliarcseconds from ICRS (22.1885805°, −45.0967005°).
 
@@ -33,7 +41,7 @@ From the repository root, run `python -I astrometry/refit.py` to verify both tab
 - The September 19, 2013 position combines four raw DECam z exposures on detector N2. The reduction measures each frame with a 1.8-pixel profile width and combines positions with inverse-variance weights. It takes the larger of the nominal combined error and the frame scatter divided by two and retains the largest per-frame registration error.
 - The other DECam positions are individual z and Y image measurements, each with signal-to-noise of at least four at both the predicted and fitted center. The archive keys are the FITS `EXPNUM` and `DETPOS` values. [NOIRLab Astro Data Archive](https://astroarchive.noirlab.edu/)
 
-The image reduction used local Gaia DR4 reference stars propagated to each exposure using catalog motion and parallax. It subtracted the median local offset between measured and propagated reference positions. The uncertainty model uses the larger of formal centroid error and the robust scatter from artificial sources planted in nearby image patches, with the registration error and a 20 mas floor added in quadrature. The supplied uncertainties include these contributions. The replay starts at this reduced table. The supplied table is enough to run it. [Gaia reference field](https://gaia.ari.uni-heidelberg.de/cone/search?RA=22.18858&DEC=-45.09670&SR=.16&VERB=3)
+The image reduction used local Gaia DR4 reference stars propagated to each exposure using catalog motion and parallax. It subtracted the median local offset between measured and propagated reference positions. The uncertainty model uses the larger of formal centroid error and the robust scatter from artificial sources planted in nearby image patches, with the registration error and a 20 mas floor added in quadrature. The supplied uncertainties include these contributions. The original replay starts from this table. [Gaia reference field](https://gaia.ari.uni-heidelberg.de/cone/search?RA=22.18858&DEC=-45.09670&SR=.16&VERB=3)
 
 ## Fit and forecast
 
@@ -53,10 +61,9 @@ The model treats the quoted errors of different coordinates and exposures as ind
 
 ## Replay
 
-Use Python 3 with NumPy and Astropy. Run from the repository root.
+After [setup](../REPLAY.md), run from the repository root.
 
 ```sh
-python -m pip install numpy astropy
 python astrometry/replay.py
 python astrometry/replay.py --utc 2027-06-19T10:00:00
 ```

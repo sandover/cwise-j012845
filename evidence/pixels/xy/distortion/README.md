@@ -1,18 +1,21 @@
 # Local distortion correction for CWISE J012845.26−450548.0
 
-The archive headers supply the distortion model. This experiment tests its local use with Gaia reference stars. It does not estimate a new camera model or measure the target's parallax.
+**On 19 DES images, the median error for a withheld reference star fell from 16.3 to 8.8 mas** when we applied the archive distortion model before a local affine fit. The original sky reduction already used this model with a simpler alignment and gave 10.0 mas in the same test. The target is fainter than the reference stars.
 
-[Corrected X,Y](rectified.csv) · [Held-out stars](held_out.csv) · [Per-image results](diagnostics.csv) · [Reproduction script](rectify.py)
+[Original measurements and selection](../README.md) · [Corrected X,Y](rectified.csv) · [Held-out stars](held_out.csv) · [Per-image results](diagnostics.csv) · [Reproduction script](rectify.py)
 
 [Parallax fits and sensitivity to individual nights](../../../../astrometry/README.md#local-registration-test)
 
 ## Reproduce
 
-Use [the original tables and headers](https://github.com/sandover/cwise-j012845/tree/2e4a8ba3c3e619cb26d275f47a463aa31f724175/evidence/pixels/xy). From a fresh output directory run the following with Python 3.13, NumPy 2.5.5 and Astropy 8.0.3.
+From the repository root after [setup](../../../../REPLAY.md), run the script in a fresh directory. It reads only the [released tables and headers](../). The three output files are `rectified.csv`, `held_out.csv` and `diagnostics.csv`.
 
-    python /path/to/rectify.py /path/to/cwise-j012845/evidence/pixels/xy
-
-Use a fresh directory to avoid overwriting existing results. The script writes three CSV files into the current directory. No images are needed.
+```sh
+xy="$PWD/evidence/pixels/xy"
+output=$(mktemp -d)
+(cd "$output" && python -I "$xy/distortion/rectify.py" "$xy")
+echo "$output"
+```
 
 ## Coordinates and checks
 

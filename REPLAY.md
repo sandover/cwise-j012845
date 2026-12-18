@@ -1,10 +1,32 @@
-# Replay the spectral comparisons
+# Reproduce the analysis
 
-Start in a clean checkout of this repository with Python and the packages in
-[requirements.txt](requirements.txt). The verification step uses only Python's
-standard library. It checks the released files, joins the central photometry to
-both input tables, reconstructs the selected sample, and recalculates the
-full-sample M, L, and T residual scores from the stored template predictions.
+Run from the repository root. The first command checks file hashes, reconstructs the spectral sample and verifies the M, L and T scores from saved predictions. The remaining checks need the packages below. Once installed, all four checks run offline.
+
+```sh
+python3 -I verify.py
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -I astrometry/check.py
+python -I evidence/pixels/xy/check.py
+python -I astrometry/refit.py
+```
+
+| Check | Expected result |
+|---|---|
+| `verify.py` | 395 measurements, 207 observation IDs, 123 selected |
+| `astrometry/check.py` | Two original solutions and 15 forecasts |
+| `evidence/pixels/xy/check.py` | 363 centers on 36 frames |
+| `astrometry/refit.py` | 21 positions and 39 comparisons under both calibration models |
+
+## Choose a starting point
+
+- **Detector measurements.** [Select frames and reference stars](evidence/pixels/xy/). [Rebuild the corrected pixels](evidence/pixels/xy/distortion/#reproduce) or [refit the parallax](astrometry/README.md#local-registration-test) from saved tables.
+- **Figures.** Run `python -I astrometry/figures.py /path/to/output` to draw both astrometry figures from the released tables. The spectral plot uses `plot.py` in the workflow below.
+- **Archive images.** [DECam, VISTA and 2MASS](evidence/pixels/README.md) and [SPHEREx and WISE](evidence/README.md#replay) have separate download and reduction instructions. The [image index](data/images.csv) lists the SPHEREx inputs.
+- **Spectral templates.** The root scripts `compare.py`, `challenge.py` and `metal.py` produce [standard](results.json), [wider library](challenge.json) and [metallicity](metal.json) comparisons. The procedure below downloads the reference spectra.
+
+## Replay the spectral comparisons
 
 Run the fits in a temporary copy so the reference outputs stay available for
 comparison. The code starts from the released per-detector fluxes and does not

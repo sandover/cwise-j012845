@@ -2,6 +2,8 @@
 
 **The candidate remains plausible. Light six arcseconds north also favors a T spectrum in all three seasons.** Its advantage is smaller than at the predicted position. Better angular resolution would help distinguish light from the same source entering neighboring measurements from a genuine blend. The proposed classification belongs to an object already in CatWISE2020.
 
+[Sky position](#test-the-spectrum-away-from-the-optical-prediction) · [Infrared motion](#does-the-infrared-light-move-with-the-optical-source) · [Other explanations](#other-ways-the-inference-could-fail) · [Image replay](#replay)
+
 ## Test the spectrum away from the optical prediction
 
 For each position I fit M, L and T dwarf standards to two SPHEREx seasons, choosing both the standard and its nonnegative scale from those two seasons. I predicted the third season without adjusting the fit, then repeated for each possible test season. The margin is the smallest weighted sum of squared errors among M, L and zero light minus that for T. A positive margin favors T. Scores use the reported flux errors. Channels can vary slightly between positions because of image coverage and wavelength cuts.

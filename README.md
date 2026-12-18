@@ -1,33 +1,43 @@
 # CWISE J012845.26−450548.0
 
-**A candidate mid-T dwarf moving 0.43 arcseconds per year.** The source is already in CatWISE2020. Its near-infrared spectrum most closely matches a T4 standard. A T template predicted all three withheld observing seasons better than the M and L alternatives tested. The distance remains uncertain.
+**A candidate mid-T brown dwarf moving 0.43 arcseconds per year.** CatWISE2020 already lists the source. The new evidence concerns its likely spectral type. Its distance remains uncertain, so we cannot yet tell how much of its apparent motion comes from proximity and how much from speed.
 
-[Challenge the classification and replay image fits](evidence/README.md) · [Check the spectrum](REPLAY.md) · [Detector X,Y and reference stars](evidence/pixels/xy/) · [Distortion correction and tests](evidence/pixels/xy/distortion/) · [Refit the motion](astrometry/README.md) · [Find the target](OBSERVING.md) · [Trace the original images](data/images.csv)
-
-![SPHEREx fluxes with L and T templates and scores for three held-out seasons](spectrum.png)
+[Get the detector measurements](evidence/pixels/xy/) · [Check the analysis](REPLAY.md) · [Plan an observation](OBSERVING.md)
 
 ## What the data tell us
 
-**Identity.** The motion links CatWISE2020 (unWISE key 0213m455o0022454r02), AllWISE J012845.06−450548.1, VHS DR7 473407684377 and DES DR2 1175002021. A [joint position test](data/locate.json) on a grid with 1″ spacing peaks at the moving prediction. A close blend remains possible. Searches through December 14, 2026, including [UltracoolSheet](https://zenodo.org/records/15802304), SIMPLE and [SPIFF QR2](https://zenodo.org/records/19051216), found no earlier classification in the records checked. This cannot establish priority.
+### The source moves east and slightly north
 
-**Classification.** Of [395 SPHEREx flux measurements](data/spectrum.csv), 123 at distinct observation IDs pass the wavelength cuts for ground-based comparison. The [best standard](results.json) is T4. A [wider library](challenge.json) favors T4.5. A [separate comparison](metal.json) favors ordinary mid-T spectra overall, though mildly metal-poor examples remain plausible. A spectrum from another instrument covering 1–2.4 µm could test the subtype and K-band shape.
+The [original position fit](astrometry/README.md) gives 420 milliarcseconds (mas) per year east and 79 north. The motion links the 2009 VISTA image pair to the later DECam observations. [WISE images](evidence/README.md#does-the-infrared-light-move-with-the-optical-source) provide a separate check.
 
-**Distance.** A [fit to 21 positions on 20 nights](astrometry/README.md) gives 84 ± 34 milliarcseconds of parallax. [Registering the same images against Gaia with a local affine fit](astrometry/README.md#local-registration-test) gives **74 ± 34 mas**. Omitting one night at a time moves that estimate from 46 to 92 mas. A [direct fit to 30 calibrated DECam images](data/pixels.json), including weaker frames, gives a lower best value of 48 milliarcseconds. The analyses share observations. If this source matched the typical luminosity of [64 comparison dwarfs](data/analogs.csv), its distance would be about 66 parsecs and its transverse speed about 133 km/s. Neither is a measurement. [Assumptions and sensitivity tests](METHODS.md)
+![East and north offsets of the 21 positions from 2009 to 2018. The source moved about four arcseconds east.](astrometry/motion.png)
+
+### The spectrum favors a mid-T dwarf
+
+Of [395 SPHEREx measurements](data/spectrum.csv), 123 pass the wavelength cuts for comparison with ground-based spectra. The closest [standard](results.json) is T4. A [wider library](challenge.json) favors T4.5. In three tests, a T template fitted to two seasons predicted the third better than the M and L alternatives.
+
+![SPHEREx fluxes compared with L and T templates, with prediction scores for each season](spectrum.png)
+
+The [strongest match](data/locate.json) lies at the predicted position, but light six arcseconds north also favors a T spectrum. A [nearby source](evidence/README.md) could contribute. An independent spectrum covering 1–2.4 µm could test the classification.
+
+### The distance remains open
+
+Fitting the same 20 nights two ways gives **84 ± 34 mas** and **74 ± 34 mas** of parallax. In the second fit, leaving out one night at a time gives 46–92 mas. Fitting the image pixels directly gives lower values. These analyses share observations and cannot be averaged as independent measurements.
+
+![Position fits give parallaxes from 74 to 86 mas. Direct pixel fits give 63 mas for 19 images and 48 mas for 30.](astrometry/parallax.png)
+
+[Compare the fits](astrometry/README.md#local-registration-test) or [inspect the original images](evidence/pixels/README.md). Repeated J-band measurements with one camera at opposite points in Earth's orbit would help separate the annual shift from the steady motion.
 
 ## Reproduce the evidence
 
-Run from the root of a clean checkout. The first command needs only Python 3. It verifies file integrity and data selection, then reconstructs the three full-sample scores from the saved predictions.
+Run `python3 -I verify.py` from the repository root for a quick integrity and spectral score check. It needs only Python 3. The [reproduction guide](REPLAY.md) separates offline checks from steps that require archive downloads.
 
-```sh
-python3 -I verify.py
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -I astrometry/check.py
-.venv/bin/python -I evidence/pixels/xy/check.py
-.venv/bin/python -I astrometry/refit.py
-```
-
-The second check refits both astrometric models and checks 15 forecast positions. The last two commands check the detector coordinates and replay 39 comparisons under both calibration models. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The [two-source test](evidence/README.md#does-a-second-source-improve-the-pixel-fit) also replays the SPHEREx localization. [Reproduce the DECam, VISTA Ks and 2MASS measurements](evidence/pixels/README.md) including artificial-source tests.
+| Question | Start here |
+|---|---|
+| Which catalog records match? | [Identity and search limits](METHODS.md#catalog-identity) |
+| How were the spectra compared? | [Methods](METHODS.md) and [tests for blending](evidence/README.md) |
+| Can I fit the positions myself? | [Original and corrected coordinates, stars and headers](evidence/pixels/xy/) |
+| Where should I point a telescope? | [Acquisition coordinates and observing dates](OBSERVING.md) |
 
 ## Sources and credit
 
