@@ -2,6 +2,27 @@
 
 The 21 reduced positions from 20 UTC nights fit a parallax of **83.69 ± 33.56 mas** with calibration allowances and **79.80 ± 38.89 mas** with free calibration terms. The measurements establish motion of approximately 0.42 arcsec per year. The nominal parallax depends on image selection and calibration, so these data leave the distance uncertain.
 
+## Local registration test
+
+The parallax depends more on which nights we use than on which reference stars we use. These are alternative reductions of the same data. The original positions remain the basis of the published acquisition forecasts.
+
+| Positions used | Gaussian calibration (mas) | Free calibration (mas) |
+|---|---:|---:|
+| Original, median shift | 83.69 ± 33.56 | 79.80 ± 38.89 |
+| Rectified, local affine fit | 74.43 ± 33.56 | 72.93 ± 38.89 |
+| Rectified, excluding the 2013 camera test | 85.67 ± 35.54 | 86.69 ± 41.51 |
+| Rectified, 19 DES images alone | 85.74 ± 36.85 | 86.69 ± 41.51 |
+
+The original sky reduction already used the image headers. For the [alternative positions](corrected_positions.csv), we start with [rectified pixels](../evidence/pixels/xy/distortion/rectified.csv). We propagate Gaia stars to each exposure and project them onto the same tangent plane as the rectified coordinates. A separate affine fit per image allows translation, rotation, scale and shear. We give the reference stars equal weight and exclude the target. We convert the fitted target position back to the original east and north convention before combining exposures.
+
+The two VISTA images use inverse formal variance per axis. The four engineering images use the larger of the formal error and the scatter from injected sources per axis before inverse-variance weighting. We keep the original epoch errors and parallax factors fixed to isolate the effect of registration. This explains why the formal uncertainties on the full sample stay the same. The [held-out star errors](../evidence/pixels/xy/distortion/) measure registration accuracy. The target is fainter.
+
+**Which observations matter?** Under Gaussian calibration, changing only the 2013 engineering night lowers the original estimate by 7.34 mas. Changing only DES raises it by 1.01 mas. With all images re-registered, dropping September 2, 2015 gives 46.42 mas and dropping September 21, 2018 gives 92.04 mas. Omitting each Gaia star in turn across all images gives 73.70–74.66 mas. These ranges describe sensitivity to selection. They are not confidence intervals.
+
+[All 39 comparisons](sensitivity.csv) include both calibration models. The data chi-square columns exclude calibration penalties. Each omitted night removes every measurement on that UTC date. Each omitted star uses its Gaia identifier as text. The equal-weight test changes only the weights within the two combined epochs.
+
+From the repository root, run `python -I astrometry/refit.py` to verify both tables offline. Add `--output /path/to/new-directory` to regenerate them separately. The [script](refit.py) checks the original weighted positions and the target shifts in the detector diagnostics before refitting.
+
 ## Measurements
 
 [Individual image X,Y and reference stars](../evidence/pixels/xy/) are available before combining frames into positions.

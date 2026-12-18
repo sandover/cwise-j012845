@@ -4,6 +4,8 @@ The archive headers supply the distortion model. This experiment tests its local
 
 [Corrected X,Y](rectified.csv) · [Held-out stars](held_out.csv) · [Per-image results](diagnostics.csv) · [Reproduction script](rectify.py)
 
+[Parallax fits and sensitivity to individual nights](../../../../astrometry/README.md#local-registration-test)
+
 ## Reproduce
 
 Use [the original tables and headers](https://github.com/sandover/cwise-j012845/tree/2e4a8ba3c3e619cb26d275f47a463aa31f724175/evidence/pixels/xy). From a fresh output directory run the following with Python 3.13, NumPy 2.5.5 and Astropy 8.0.3.

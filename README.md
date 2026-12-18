@@ -12,7 +12,7 @@
 
 **Classification.** Of [395 SPHEREx flux measurements](data/spectrum.csv), 123 at distinct observation IDs pass the wavelength cuts for ground-based comparison. The [best standard](results.json) is T4. A [wider library](challenge.json) favors T4.5. A [separate comparison](metal.json) favors ordinary mid-T spectra overall, though mildly metal-poor examples remain plausible. A spectrum from another instrument covering 1–2.4 µm could test the subtype and K-band shape.
 
-**Distance.** A [fit to 21 positions on 20 nights](astrometry/README.md) gives 84 ± 34 milliarcseconds of parallax. A [direct fit to 30 calibrated DECam images](data/pixels.json), including weaker frames, gives a lower best value of 48 milliarcseconds. The analyses share observations. If this source matched the typical luminosity of [64 comparison dwarfs](data/analogs.csv), its distance would be about 66 parsecs and its transverse speed about 133 km/s. Neither is a measurement. [Assumptions and sensitivity tests](METHODS.md)
+**Distance.** A [fit to 21 positions on 20 nights](astrometry/README.md) gives 84 ± 34 milliarcseconds of parallax. [Registering the same images against Gaia with a local affine fit](astrometry/README.md#local-registration-test) gives **74 ± 34 mas**. Omitting one night at a time moves that estimate from 46 to 92 mas. A [direct fit to 30 calibrated DECam images](data/pixels.json), including weaker frames, gives a lower best value of 48 milliarcseconds. The analyses share observations. If this source matched the typical luminosity of [64 comparison dwarfs](data/analogs.csv), its distance would be about 66 parsecs and its transverse speed about 133 km/s. Neither is a measurement. [Assumptions and sensitivity tests](METHODS.md)
 
 ## Reproduce the evidence
 
@@ -23,9 +23,11 @@ python3 -I verify.py
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -I astrometry/check.py
+.venv/bin/python -I evidence/pixels/xy/check.py
+.venv/bin/python -I astrometry/refit.py
 ```
 
-The second check refits both astrometric models and checks 15 forecast positions. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The [two-source test](evidence/README.md#does-a-second-source-improve-the-pixel-fit) also replays the SPHEREx localization. [Reproduce the DECam, VISTA Ks and 2MASS measurements](evidence/pixels/README.md) including artificial-source tests.
+The second check refits both astrometric models and checks 15 forecast positions. The last two commands check the detector coordinates and replay 39 comparisons under both calibration models. To regenerate template rankings and predictions, follow [the spectral replay](REPLAY.md). The fits start at extracted fluxes and reduced positions. The [image checks](evidence/README.md#replay) start from SPHEREx and WISE cutouts. The [two-source test](evidence/README.md#does-a-second-source-improve-the-pixel-fit) also replays the SPHEREx localization. [Reproduce the DECam, VISTA Ks and 2MASS measurements](evidence/pixels/README.md) including artificial-source tests.
 
 ## Sources and credit
 
