@@ -1,5 +1,7 @@
 # Detector X,Y for CWISE J012845.26−450548.0
 
+**[Get a FITS table for each exposure](../fits/)** for the target and surrounding sources. The smaller tables below contain only the target and selected reference stars.
+
 **Start with the 19 Dark Energy Survey images.** The table below links the original measurements, corrected pixels and sky positions for the same target. No image downloads are needed to fit the positions.
 
 | Task | Files | What to use |

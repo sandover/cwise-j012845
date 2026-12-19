@@ -1,6 +1,6 @@
 # Reproduce the analysis
 
-Run from the repository root. The first command checks file hashes, reconstructs the spectral sample and verifies the M, L and T scores from saved predictions. The remaining checks need the packages below. Once installed, all four checks run offline.
+Run from the repository root. The first command checks file hashes, reconstructs the spectral sample and verifies the M, L and T scores from saved predictions. The remaining checks need the packages below. Once installed, all five checks run offline.
 
 ```sh
 python3 -I verify.py
@@ -9,6 +9,7 @@ python3 -m venv .venv
 python -m pip install -r requirements.txt
 python -I astrometry/check.py
 python -I evidence/pixels/xy/check.py
+python -I evidence/pixels/fits/check.py
 python -I astrometry/refit.py
 ```
 
@@ -17,6 +18,7 @@ python -I astrometry/refit.py
 | `verify.py` | 395 measurements, 207 observation IDs, 123 selected |
 | `astrometry/check.py` | Two original solutions and 15 forecasts |
 | `evidence/pixels/xy/check.py` | 363 centers on 36 frames |
+| `evidence/pixels/fits/check.py` | [25 accepted and 11 diagnostic FITS catalogs](evidence/pixels/fits/), including the downloadable ZIP |
 | `astrometry/refit.py` | 21 positions and 39 comparisons under both calibration models |
 
 ## Choose a starting point

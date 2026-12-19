@@ -1,90 +1,67 @@
-# FITS extracts for Richard Smart / Maximiliano Vega Aguilera
+# CWISE J012845.26−450548.0 · Field catalogs
 
-Per-observation object lists for **CWISE J012845.26-450548.0**, made 2026-12-18
-following Richard Smart's spec (all objects on the chip in a 5'×5' square around
-the target; columns x, y, errx, erry, ra, dec, mag; header object, MJD,
-tarra/tardec). No example FITS was attached to his email in the copy we have,
-so the written spec was followed exactly; extra columns/keywords are additions,
-not substitutions.
+**[Download 25 FITS tables and their index](https://raw.githubusercontent.com/sandover/cwise-j012845/main/evidence/pixels/fits/CWISE-J012845-25.zip)** · [All exposures](index.csv) · [Source images and hashes](../xy/frames.csv)
+
+Each file covers the part of a 5′ × 5′ square around the target recorded on one detector. The ZIP contains 2,970 rows across 25 images on 20 nights. Each image includes the target once. Field rows are candidate sources, including extended objects and possible artifacts. Rows in different exposures can represent the same object.
 
 ## Contents
 
-25 FITS binary tables, one per accepted observation Brandon measured
-(repo sandover/cwise-j012845, `evidence/pixels/xy/frames.csv`, target_pass=True):
-19 DES DECam (11 z, 8 Y), 4 DECam camera-test z (2013-09-19, raw, detector N2),
-2 VISTA Hemisphere Survey J (2009-12-12). The repo itself only holds
-target + reference-star centroids, so these were re-extracted from the archival
-chip images (NOIRLab Astro Data Archive / VSA URLs in frames.csv; every
-download verified against the repo's SHA-256).
+| Images | Role |
+|---|---|
+| 19 calibrated DECam exposures, 11 z and 8 Y | Start here. Dark Energy Survey, 2013–2018 |
+| Four raw DECam z exposures, N2 | One camera-test night, 2013 September 19. Analyze separately before combining |
+| Two VISTA Hemisphere Survey J images | Two pointings on 2009 December 12. Pixel coordinates refer to the supplied cutouts |
 
-| file | kind | band | MJD (UTC) | objects | box coverage | target mag |
-|---|---|---|---|---|---|---|
-| CWISE_J012845_VISTA_5440548_14_J.fits | VISTA_J_cutout | J | 55177.1946 | 92 | 1.00 | 19.32 |
-| CWISE_J012845_VISTA_5440457_15_J.fits | VISTA_J_cutout | J | 55177.1988 | 96 | 1.00 | 19.37 |
-| CWISE_J012845_DECam_236061_N2_z.fits | DECam_raw | z | 56554.3916 | 176 | 0.80 | 22.13 |
-| CWISE_J012845_DECam_236062_N2_z.fits | DECam_raw | z | 56554.3923 | 167 | 0.81 | 22.11 |
-| CWISE_J012845_DECam_236063_N2_z.fits | DECam_raw | z | 56554.3930 | 169 | 0.82 | 22.04 |
-| CWISE_J012845_DECam_236064_N2_z.fits | DECam_raw | z | 56554.3941 | 187 | 0.82 | 22.15 |
-| CWISE_J012845_DECam_247261_N29_Y.fits | DECam_calibrated | Y | 56592.2993 | 29 | 0.55 | 21.11 |
-| CWISE_J012845_DECam_253466_N29_z.fits | DECam_calibrated | z | 56609.2263 | 102 | 0.57 | 22.33 |
-| CWISE_J012845_DECam_255551_S28_Y.fits | DECam_calibrated | Y | 56614.2495 | 78 | 1.00 | 21.54 |
-| CWISE_J012845_DECam_256709_S28_z.fits | DECam_calibrated | z | 56617.2378 | 200 | 1.00 | 22.37 |
-| CWISE_J012845_DECam_274036_N24_Y.fits | DECam_calibrated | Y | 56671.0819 | 48 | 0.89 | 21.12 |
-| CWISE_J012845_DECam_374873_N24_z.fits | DECam_calibrated | z | 56965.1190 | 180 | 0.92 | 22.20 |
-| CWISE_J012845_DECam_470209_N16_Y.fits | DECam_calibrated | Y | 57267.4143 | 122 | 0.65 | 21.43 |
-| CWISE_J012845_DECam_495008_N16_z.fits | DECam_calibrated | z | 57346.2199 | 135 | 0.66 | 22.40 |
-| CWISE_J012845_DECam_566626_N23_Y.fits | DECam_calibrated | Y | 57623.3961 | 88 | 1.00 | 21.36 |
-| CWISE_J012845_DECam_582114_N23_z.fits | DECam_calibrated | z | 57670.0602 | 150 | 1.00 | 22.20 |
-| CWISE_J012845_DECam_675714_S24_Y.fits | DECam_calibrated | Y | 58004.3106 | 69 | 0.85 | 21.44 |
-| CWISE_J012845_DECam_693036_S23_z.fits | DECam_calibrated | z | 58058.1113 | 176 | 1.00 | 22.02 |
-| CWISE_J012845_DECam_706804_S4_z.fits | DECam_calibrated | z | 58111.1318 | 210 | 1.00 | 22.26 |
-| CWISE_J012845_DECam_707178_S23_Y.fits | DECam_calibrated | Y | 58112.1465 | 138 | 1.00 | 21.23 |
-| CWISE_J012845_DECam_776032_S24_z.fits | DECam_calibrated | z | 58382.2663 | 182 | 0.89 | 22.29 |
-| CWISE_J012845_DECam_787738_N16_z.fits | DECam_calibrated | z | 58418.1661 | 233 | 1.00 | 22.14 |
-| CWISE_J012845_DECam_803578_N24_z.fits | DECam_calibrated | z | 58468.1281 | 74 | 0.97 | 22.24 |
-| CWISE_J012845_DECam_803884_N24_z.fits | DECam_calibrated | z | 58469.0513 | 96 | 0.96 | 22.11 |
-| CWISE_J012845_DECam_803885_N24_Y.fits | DECam_calibrated | Y | 58469.0519 | 56 | 0.96 | 21.11 |
-
-"Box coverage" is the fraction of the 5'×5' square that falls on that chip;
-the target sits near a chip edge in several DES frames, so those squares are
-truncated by the chip, as requested ("on a given chip").
+The [11 weak exposures](weak/) are separate and excluded from the ZIP. Their target rows are forced fits below the original acceptance criteria. They add no claimed detections. The online index includes all 36 frames. The ZIP index includes only the 25 accepted frames.
 
 ## Columns and header
 
-- `id`, `x`, `y` (1-based chip pixels; raw DECam includes prescan, matching
-  the repo), `errx`, `erry` (formal fixed-width-Gaussian fit errors, pixels —
-  they omit distortion/alignment/blend systematics), `ra`, `dec` (deg, image
-  WCS; for the raw camera-test frames the repo's saved WCS headers, which
-  include its coarse alignment), `mag`, `flux` (counts), `snr`, `is_target`.
-- Header: `OBJECT` = target name, `MJD`/`MJD-OBS` (UTC), `TARRA`/`TARDEC`
-  (target's measured position at that epoch, deg), `FILTER`, `EXPOSURE`,
-  `DETECTOR`, `PROGRAM`, `EXPTIME`, `MAGZP`, `MAGCORR`, `PIXSCALE`,
-  `BOXSIZE`, `COVERAGE`, plus the image WCS.
-- Detection: local maxima on a PSF-smoothed image, refit with the repo's
-  fixed-width Gaussian + plane on 15×15 stamps; kept at fit SNR ≥ 5.
-  The target is force-included with the repo's centroid in every file
-  (its DES SNR is 4.3–13, below 5 in three frames).
+Read the binary table in extension 1, named `OBJECTS`. The primary and table headers both contain `OBJECT`, `MJD` (UTC epoch from the frame list), `TARRA` and `TARDEC` (measured target coordinates in degrees), `FILTER`, `EXPOSURE`, `DETECTOR` and `TARPASS`. The target is row 1 in FITS numbering. The table header includes the original image coordinate transformation.
+
+```python
+from astropy.io import fits
+
+with fits.open("CWISE_J012845_DECam_256709_S28_z.fits") as hd:
+    h, t = hd["OBJECTS"].header, hd["OBJECTS"].data
+    target = t[t["is_target"]]
+    field = t[~t["is_target"] & (t["flags"] == 0)]
+    print(h["MJD"], target["x"], target["y"], len(field))
+```
+
+| Columns | Meaning |
+|---|---|
+| `x`, `y` | One-based detector pixels before distortion correction. Raw DECam includes the prescan. VISTA uses the 921 × 921 cutout grid |
+| `errx`, `erry` | Formal centroid errors in pixels. They exclude shared registration, blending and distortion uncertainties |
+| `ra`, `dec` | Degrees from the saved image WCS, including coarse alignment on the raw frames. Fit local registration separately |
+| `mag`, `flux`, `snr` | Approximate magnitude, fitted Gaussian flux in counts, and fitted signal-to-noise ratio |
+| `id`, `is_target`, `gaia_id` | File-local row number, target marker, and a text identifier for previously measured Gaia references only. Blank means unassigned |
+| `fit_rms`, `flags` | RMS profile residual divided by local background scatter, and a sum of quality flags |
+
+Start with unflagged field rows and match across exposures. A zero flag does not establish that a source is a stable star. Flags are 1 for `fit_rms` above five, 2 for a neighbor within three profile widths, 4 for reaching a supplied saturation threshold, 8 for a center within 15 pixels of an active edge, 16 for proximity to a masked column, and 32 for a weak target fit. Some inputs lack a saturation threshold.
+
+## Field selection
+
+The search uses local peaks in a Gaussian-smoothed image after subtracting a broader background. Seeds must exceed 3.5 robust background scatters. We fit a fixed-width Gaussian plus a plane on a 15 × 15 patch and keep finite positive fits with S/N ≥ 5 away from the optimizer boundary. Within 2.5 pixels, the target takes precedence, then the higher S/N fit. The target always retains its [published center and errors](../xy/centroids.csv), even below the field threshold. Neither detection completeness nor point-source classification is guaranteed.
+
+The box uses east and north offsets within ±150″ of the target. `COVERAGE` estimates the fraction where a full patch fits on the active detector, sampled at 1″ intervals before masking stripes or bad pixels. Nine accepted images cover the entire box. The smallest usable fraction is 54%. Do not interpret missing coverage as a non-detection.
+
+**Revision to the original catalogs.** The earlier raw N2 lists contained 359 peaks near column 60 where fitting windows crossed into prescan pixels. The new extraction requires the patch to stay inside DATASEC on those frames. It also masks seeds and centers within two pixels of column 300 on exposures 470209 and 495008 and column 90 on 255551 and 256709. These strips showed repeated peaks and anomalous pixel scatter. The masks can also remove genuine sources. Match by sky position, since row IDs change across reductions.
 
 ## Magnitudes — read this before using them
 
-`flux = 2π · height · σx · σy` from the Gaussian fit; initially
-`mag = MAGZP − 2.5 log10(flux)` with the header zeropoint (DES MAGZERO1/MAGZERO,
-VISTA MAGZPT + 2.5 log10 EXPTIME). The archival headers are **not** on a common
-system across pipeline versions: bright-star matching showed frame-to-frame
-offsets up to ~1.2 mag (and no zeropoint at all in DES 470209 or the raw
-camera-test frames). Each frame's mags were therefore tied per band by
-bright-star matching (SNR>30, MAD ≈ 0.03 mag; offset in header `MAGCORR`),
-anchored to DES 256709 (z), DES 255551 (Y) and VISTA 5440548 (J) header
-systems — the ones closest to Gaia-based expectations for the reference stars.
-Resulting target mags are consistent (z ≈ 22.0–22.4, Y ≈ 21.1–21.5, J ≈ 19.3),
-but the **absolute zero is uncertain at roughly the 0.3 mag level** (Gaussian
-flux vs total flux, anchor zeropoints). The `flux` column is the raw
-measurement if Max wants to recalibrate. For astrometry, which is the point,
-none of this matters.
+The Gaussian flux is 2π times fitted height times both profile widths. Magnitude is `MAGZP − 2.5 log10(flux)`. Each band uses a header anchor, 256709 for z, 255551 for Y and 5440548 for J. The J anchor includes the exposure-time term. Other frames use a median offset from mutual nearest matches within 1.5″, restricted to unflagged non-target sources above S/N 20 and clipped at the larger of 0.1 mag and three robust scatters. `MAGREF` identifies the anchor and `NZP` counts the matches. This reduction recomputes the offsets and stores the final zero point directly. Do not apply earlier corrections.
+
+These are relative brightness estimates for matching. Profile loss, detector response, observing conditions and differences between filters limit absolute photometry. The raw camera tests warrant particular caution.
 
 ## Verification
 
-Every file was reopened and checked: required columns and header keys present,
-exactly one target row matching the repo centroid exactly, all rows inside the
-5'×5' square, finite mags, positive errors. Reference stars from the repo that
-fall inside the square are all recovered, with positions agreeing to ≤0.021 pix.
+The [offline check](check.py) tests the schema, frame identities, target rows and errors, sky projection, masks, photometry, reference matches, index and ZIP contents. All 137 in-field reference measurements on accepted frames match the earlier centers within 0.021 pixel. This checks consistency with the earlier reduction of the same images.
+
+From the repository root after [setup](../../../REPLAY.md), run the following. Only extraction requires the 36 original images, saved under the filenames in [frames.csv](../xy/frames.csv). The [extractor](extract.py) verifies each SHA-256 before reading pixels. Use a new output directory.
+
+```sh
+python -I evidence/pixels/fits/check.py
+python -I evidence/pixels/fits/extract.py /path/to/images /path/to/new-output
+```
+
+Run `check.py --package` from this directory with Python to regenerate the published index and ZIP from the checked tables. [Original archive credits](../../../README.md#sources-and-credit) · [Detector conventions](../xy/README.md) · [Parallax analysis](../../../astrometry/README.md)

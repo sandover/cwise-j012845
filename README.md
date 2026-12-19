@@ -2,7 +2,7 @@
 
 **A candidate mid-T brown dwarf moving 0.43 arcseconds per year.** CatWISE2020 already lists the source. The new evidence concerns its likely spectral type. Its distance remains uncertain, so we cannot yet tell how much of its apparent motion comes from proximity and how much from speed.
 
-[Get the detector measurements](evidence/pixels/xy/) · [Check the analysis](REPLAY.md) · [Plan an observation](OBSERVING.md)
+[Download field catalogs](evidence/pixels/fits/) · [Get the detector measurements](evidence/pixels/xy/) · [Check the analysis](REPLAY.md) · [Plan an observation](OBSERVING.md)
 
 ## What the data tell us
 
